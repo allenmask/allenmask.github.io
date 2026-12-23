@@ -1,0 +1,41 @@
+name: Update Market Data
+
+on:
+  schedule:
+    # Every 30 minutes during US market hours (Mon-Fri, 13:30-21:00 UTC)
+    - cron: '*/30 13-21 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-market-data
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest quotes
+        run: python3 scripts/update-market-data.py
+
+      - name: Commit updated quotes if changed
+        run: |
+          if git diff --quiet market-data.json; then
+            echo "No changes to market-data.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add market-data.json
+          git commit -m "chore: refresh live market ticker data"
+          git push

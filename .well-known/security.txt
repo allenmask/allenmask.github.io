@@ -1,0 +1,4 @@
+Contact: mailto:mail@allenmask.com
+Expires: 2027-12-23T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://allenmask.com/.well-known/security.txt

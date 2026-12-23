@@ -1,0 +1,21 @@
+{
+  "name": "Allen Mask",
+  "short_name": "Allen Mask",
+  "description": "Allen Mask — Growth Investor, Partner at WestCap, Tech Alum of Sonos, Airbnb, Google, and Goldman Sachs.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c0d10",
+  "theme_color": "#0c0d10",
+  "icons": [
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/favicon.png",
+      "sizes": "400x400",
+      "type": "image/png"
+    }
+  ]
+}

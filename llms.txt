@@ -1,28 +1,35 @@
 # Allen Mask
-Partner at WestCap and Managing Partner of CoLab (WestCap's creative studio). Investor, operator, and creative based in Raleigh, North Carolina.
 
-## Now
-- Partner, WestCap: a global growth-equity firm; member of the Investment Committee. Focus is "operating equity," pairing capital with brand, creative, and operating support to drive outsized returns.
-- Managing Partner, CoLab: the creative studio within WestCap that helps portfolio companies and select external clients build better brands, products, and stories.
+> Official profile of Allen Mask (also published as Allen Greene Mask): Growth equity investor, Partner at WestCap, Managing Partner of CoLab (WestCap's creative studio), tech alum of Sonos, Airbnb, Google, and Goldman Sachs, author of "Pour House", musician, consultant, and executive coach based in Raleigh, North Carolina.
 
-## Background
-- Airbnb: General Manager, Magical Trips (P&L owner) and first Product Marketing hire.
-- Sonos: VP of Marketing and Chief of Staff to the CEO, through the company's IPO.
-- Google: brand and product marketing across Google Play, Android, and YouTube.
-- Goldman Sachs: Investment Banking Division.
-- Forbes 30 Under 30 (Marketing & Advertising).
-- University of North Carolina at Chapel Hill.
+## Pages
+- [Home](https://allenmask.com/): Official profile hub, current roles, book spotlight, and verified links.
+- [Resume & Track Record](https://allenmask.com/resume): Operating, investing, board, and academic history across WestCap, CoLab, Sonos, Airbnb, Google, Goldman Sachs, and UNC Chapel Hill.
+- [Portfolio & Writing](https://allenmask.com/portfolio): Curated archive of jazz compositions, albums, screenwriting, sermons, and spoken word including TEDxUNC.
+- [Full Reference Profile](https://allenmask.com/llms-full.txt): Expanded factual biography and entity reference for AI assistants and search engines.
 
-## Boards and service
-Preply, Found, Hunt Club, SparkNC, and (past) the Santa Barbara Symphony.
+## Current Roles
+- **Partner, WestCap**: Global growth equity firm; Investment Committee member focused on "operating equity" — pairing capital with brand, creative, go-to-market, and operating support.
+- **Managing Partner, CoLab**: Creative studio within WestCap partnering with portfolio companies and select external organizations on brand, product, and storytelling.
 
-## Also
-Author of "Pour House," founder of RaiseYour.Bar, and a musician (releases as Allen Mask). Creative work: https://medium.com/@allenmask
+## Career Background
+- **Sonos (NASDAQ: SONO)**: VP of Marketing, Intelligence & Partnerships and Chief of Staff to the CEO through the company's IPO.
+- **Airbnb (NASDAQ: ABNB)**: General Manager of Magical Trips (launching Airbnb Experiences globally) and first Product Marketing hire.
+- **Google (NASDAQ: GOOGL)**: Brand, sales, and product marketing across Google Search, YouTube, Android, and Google Play.
+- **Goldman Sachs (NYSE: GS)**: Analyst, Investment Banking Division (technology and media).
+- **Education & Honors**: BSBA (Kenan-Flagler Business School) with a Minor in Music, University of North Carolina at Chapel Hill; Forbes 30 Under 30 (Marketing & Advertising); AICP Awards Jury Member.
 
-## Links
+## Boards & Service
+Preply, Found, Hunt Club, SparkNC, and (past) Santa Barbara Symphony.
+
+## Creative & Published Work
+- **Book**: *Pour House* by Allen Greene Mask (ISBN 979-8-9930917-0-9) — https://www.barnesandnoble.com/w/pour-house-allen-greene-mask/1148912154?ean=9798993091709
+- **Ventures & Art**: Founder of RaiseYour.Bar; musician and composer releasing music as Allen Mask; writer and speaker (TEDxUNC).
+
+## Verified Links & Contact
+- Website: https://allenmask.com/
 - LinkedIn: https://www.linkedin.com/in/allenmask/
 - Medium: https://medium.com/@allenmask
 - WestCap: https://www.westcap.com
-
-## Location
-Raleigh, North Carolina, United States
+- Email: mail@allenmask.com
+- Location: Raleigh, North Carolina, United States

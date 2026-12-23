@@ -2,23 +2,151 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Portfolio & Writing | Allen Mask</title>
-  <meta name="description" content="Portfolio of essays, jazz compositions, screenplays, and creative projects by Allen Mask — independent artist and undercover creative." />
-  <meta property="og:title" content="Portfolio & Writing | Allen Mask" />
-  <meta property="og:description" content="Curated works as a writer, designer, and musician." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio &amp; Writing | Allen Mask</title>
+  <meta name="description" content="Portfolio of essays, jazz compositions, albums, screenplays, and creative projects by Allen Mask — author, composer, and independent artist." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#0c0d10" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f4f4f6" media="(prefers-color-scheme: light)" />
+  <link rel="canonical" href="https://allenmask.com/portfolio" />
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://allenmask.com/llms.txt" />
+
+  <!-- Security & Referrer Hardening -->
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; object-src 'none'; upgrade-insecure-requests" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Allen Mask" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Portfolio &amp; Writing | Allen Mask" />
+  <meta property="og:description" content="Curated works by Allen Mask spanning jazz composition, screenwriting, music production, essays, and spoken word." />
   <meta property="og:url" content="https://allenmask.com/portfolio" />
   <meta property="og:image" content="https://allenmask.com/assets/headshot.jpg" />
-  
-  <!-- Favicon / Brand Icon -->
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="1200" />
+  <meta property="og:image:alt" content="Portrait of Allen Mask" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Portfolio &amp; Writing | Allen Mask" />
+  <meta name="twitter:description" content="Curated works by Allen Mask spanning jazz composition, screenwriting, music production, essays, and spoken word." />
+  <meta name="twitter:image" content="https://allenmask.com/assets/headshot.jpg" />
+  <meta name="twitter:image:alt" content="Portrait of Allen Mask" />
+
+  <!-- Structured Data: CollectionPage + CreativeWork Graph (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://allenmask.com/portfolio#webpage",
+        "url": "https://allenmask.com/portfolio",
+        "name": "Portfolio & Writing | Allen Mask",
+        "dateModified": "2026-12-23",
+        "inLanguage": "en-US",
+        "isPartOf": { "@id": "https://allenmask.com/#website" },
+        "author": { "@id": "https://allenmask.com/#person" },
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "MusicComposition",
+                "name": "Daylight Savings",
+                "datePublished": "2025",
+                "url": "https://medium.com/@allenmask/tune-daylight-savings-2025-0cef883ef833",
+                "composer": { "@id": "https://allenmask.com/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "Article",
+                "name": "Better Together (09/29)",
+                "datePublished": "2024",
+                "url": "https://medium.com/@allenmask/sermon-better-together-2024-7cfbd276ff09",
+                "author": { "@id": "https://allenmask.com/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "In Vitro",
+                "datePublished": "2023",
+                "url": "https://medium.com/@allenmask/screenplay-in-vitro-2023-356f8fdd4650",
+                "author": { "@id": "https://allenmask.com/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "MusicAlbum",
+                "name": "Loop Dreams",
+                "datePublished": "2023",
+                "url": "https://medium.com/@allenmask/loop-dreams-489e9b9ce46c",
+                "byArtist": { "@id": "https://allenmask.com/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "MusicAlbum",
+                "name": "Pandemos",
+                "datePublished": "2022",
+                "url": "https://medium.com/@allenmask/music-pandemos-2022-c5b33864c150",
+                "byArtist": { "@id": "https://allenmask.com/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "MusicAlbum",
+                "name": "Feast",
+                "datePublished": "2020",
+                "url": "https://medium.com/@allenmask/feast-9081a4a64fb5",
+                "byArtist": { "@id": "https://allenmask.com/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "TEDxUNC: A Speech in Spoken Word",
+                "datePublished": "2013",
+                "url": "https://medium.com/@allenmask/tedxunc-a435960aa83c",
+                "author": { "@id": "https://allenmask.com/#person" }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Favicon / Brand Icons -->
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
   <link rel="shortcut icon" href="favicon.ico" />
-  
+  <link rel="manifest" href="site.webmanifest" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="assets/theme-init.js"></script>
 
   <style>
     :root {
@@ -69,9 +197,10 @@
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--bg);
       background-image: var(--bg-ambient);
-      background-attachment: fixed;
+      background-repeat: no-repeat;
       color: var(--text);
       min-height: 100vh;
+      min-height: 100dvh;
       display: flex;
       justify-content: center;
       align-items: flex-start;
@@ -79,9 +208,20 @@
       transition: background 0.3s ease, color 0.3s ease;
     }
 
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
     .bio-wrapper {
       width: 100%;
       max-width: 540px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    main {
       display: flex;
       flex-direction: column;
       gap: 24px;
@@ -107,6 +247,7 @@
       color: var(--text);
       text-decoration: none;
       backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       transition: all 0.2s ease;
     }
 
@@ -132,6 +273,7 @@
       justify-content: center;
       cursor: pointer;
       backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       transition: all 0.2s ease;
     }
 
@@ -165,6 +307,7 @@
       border-radius: var(--radius);
       padding: 22px;
       backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
       box-shadow: var(--shadow-card);
       font-size: 0.92rem;
       line-height: 1.6;
@@ -181,7 +324,7 @@
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--text-dim);
-      margin: 28px 0 12px 4px;
+      margin: 4px 0 -12px 4px;
     }
 
     /* Portfolio Cards Grid */
@@ -201,6 +344,7 @@
       border: 1px solid var(--card-border);
       border-radius: var(--radius);
       backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
       box-shadow: var(--shadow-card);
       text-decoration: none;
       color: inherit;
@@ -279,13 +423,13 @@
       border: 1px solid var(--card-border);
       border-radius: var(--radius);
       backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
       text-decoration: none;
       color: var(--text);
       font-weight: 700;
       font-size: 0.92rem;
       box-shadow: var(--shadow-card);
       transition: all 0.2s ease;
-      margin-top: 8px;
     }
 
     .external-link-btn:hover {
@@ -295,7 +439,7 @@
 
     .bio-footer {
       text-align: center;
-      padding: 24px 0 8px;
+      padding: 12px 0 8px;
     }
 
     .bio-badge {
@@ -314,179 +458,156 @@
   <div class="bio-wrapper">
 
     <!-- Top Navigation -->
-    <div class="top-bar">
-      <a href="index.html" class="back-btn">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+    <header class="top-bar">
+      <a href="/" class="back-btn">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
         <span>Back</span>
       </a>
       <div class="top-actions">
-        <button class="btn-icon" id="themeToggle" title="Toggle Theme">
-          <svg id="moonIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-          <svg id="sunIcon" style="display:none;" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        <button type="button" class="btn-icon" id="themeToggle" title="Toggle Theme" aria-label="Toggle color theme" aria-pressed="false">
+          <svg aria-hidden="true" id="moonIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg aria-hidden="true" id="sunIcon" style="display:none;" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
         </button>
       </div>
-    </div>
+    </header>
 
-    <!-- Hero -->
-    <div class="page-hero">
-      <h1>Portfolio &amp; Writing</h1>
-      <div class="page-subtitle">Allen Mask &middot; Independent Artist &amp; Undercover Creative</div>
-    </div>
+    <main>
+      <!-- Hero -->
+      <section class="page-hero">
+        <h1>Portfolio &amp; Writing</h1>
+        <div class="page-subtitle">Allen Mask &middot; Independent Artist &amp; Undercover Creative</div>
+      </section>
 
-    <!-- Intro Card -->
-    <div class="intro-card">
-      A curated archive of celebrated works spanning <strong>modern jazz composition, screenwriting, music production, sermons, and spoken word</strong>.
-    </div>
+      <!-- Intro Card -->
+      <section class="intro-card" aria-label="Portfolio overview">
+        A curated archive of works spanning <strong>modern jazz composition, screenwriting, music production, sermons, and spoken word</strong>.
+      </section>
 
-    <!-- Works List -->
-    <div class="section-heading">Featured Works &amp; Publications</div>
-    <div class="portfolio-grid">
+      <!-- Works List -->
+      <h2 class="section-heading">Featured Works &amp; Publications</h2>
+      <nav class="portfolio-grid" aria-label="Featured works">
 
-      <!-- 1. Daylight Savings -->
-      <a href="https://medium.com/@allenmask/tune-daylight-savings-2025-0cef883ef833" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-        <div class="item-content">
-          <div class="item-meta-row">
-            <span class="category-badge">Jazz / Composition</span>
-            <span class="item-year">2025</span>
+        <!-- 1. Daylight Savings -->
+        <a href="https://medium.com/@allenmask/tune-daylight-savings-2025-0cef883ef833" target="_blank" rel="noopener noreferrer" class="portfolio-item external-link">
+          <div class="item-content">
+            <div class="item-meta-row">
+              <span class="category-badge">Jazz / Composition</span>
+              <span class="item-year">2025</span>
+            </div>
+            <div class="item-title">Daylight Savings</div>
+            <div class="item-desc">A colloquial modern jazz tune featuring saxophonist Andrew Van Tassel and guitarist Jonny Fung over hand drums and synthetic bass.</div>
           </div>
-          <div class="item-title">Daylight Savings</div>
-          <div class="item-desc">A colloquial modern jazz tune featuring saxophonist Andrew Van Tassel and guitarist Jonny Fung over hand drums and synthetic bass.</div>
-        </div>
-        <div class="item-arrow">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-        </div>
-      </a>
-
-      <!-- 2. Better Together -->
-      <a href="https://medium.com/@allenmask/sermon-better-together-2024-7cfbd276ff09" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-        <div class="item-content">
-          <div class="item-meta-row">
-            <span class="category-badge">Sermon / Essay</span>
-            <span class="item-year">2024</span>
+          <div class="item-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
           </div>
-          <div class="item-title">Better Together (09/29)</div>
-          <div class="item-desc">A message and reflection delivered for church on unity, community, purpose, and relational stewardship.</div>
-        </div>
-        <div class="item-arrow">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-        </div>
-      </a>
+        </a>
 
-      <!-- 3. In Vitro -->
-      <a href="https://medium.com/@allenmask/screenplay-in-vitro-2023-356f8fdd4650" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-        <div class="item-content">
-          <div class="item-meta-row">
-            <span class="category-badge">Screenplay</span>
-            <span class="item-year">2023</span>
+        <!-- 2. Better Together -->
+        <a href="https://medium.com/@allenmask/sermon-better-together-2024-7cfbd276ff09" target="_blank" rel="noopener noreferrer" class="portfolio-item external-link">
+          <div class="item-content">
+            <div class="item-meta-row">
+              <span class="category-badge">Sermon / Essay</span>
+              <span class="item-year">2024</span>
+            </div>
+            <div class="item-title">Better Together (09/29)</div>
+            <div class="item-desc">A message and reflection delivered for church on unity, community, purpose, and relational stewardship.</div>
           </div>
-          <div class="item-title">In Vitro</div>
-          <div class="item-desc">Debut feature screenplay exploring identity, creation, modern human connection, and technology.</div>
-        </div>
-        <div class="item-arrow">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-        </div>
-      </a>
-
-      <!-- 4. Loop Dreams -->
-      <a href="https://medium.com/@allenmask/loop-dreams-489e9b9ce46c" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-        <div class="item-content">
-          <div class="item-meta-row">
-            <span class="category-badge">Instrumentals</span>
-            <span class="item-year">2023</span>
+          <div class="item-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
           </div>
-          <div class="item-title">Loop Dreams</div>
-          <div class="item-desc">A curated pack of instrumental beats, rhythmic studies, and sample-based creative exercises.</div>
-        </div>
-        <div class="item-arrow">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-        </div>
-      </a>
+        </a>
 
-      <!-- 5. Pandemos -->
-      <a href="https://medium.com/@allenmask/music-pandemos-2022-c5b33864c150" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-        <div class="item-content">
-          <div class="item-meta-row">
-            <span class="category-badge">EP / Album</span>
-            <span class="item-year">2022</span>
+        <!-- 3. In Vitro -->
+        <a href="https://medium.com/@allenmask/screenplay-in-vitro-2023-356f8fdd4650" target="_blank" rel="noopener noreferrer" class="portfolio-item external-link">
+          <div class="item-content">
+            <div class="item-meta-row">
+              <span class="category-badge">Screenplay</span>
+              <span class="item-year">2023</span>
+            </div>
+            <div class="item-title">In Vitro</div>
+            <div class="item-desc">Debut feature screenplay exploring identity, creation, modern human connection, and technology.</div>
           </div>
-          <div class="item-title">Pandemos</div>
-          <div class="item-desc">First solo EP project capturing the emotional textures of isolation, deep focus, and sonic exploration.</div>
-        </div>
-        <div class="item-arrow">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-        </div>
-      </a>
-
-      <!-- 6. Feast -->
-      <a href="https://medium.com/@allenmask/feast-9081a4a64fb5" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-        <div class="item-content">
-          <div class="item-meta-row">
-            <span class="category-badge">Full LP</span>
-            <span class="item-year">2020</span>
+          <div class="item-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
           </div>
-          <div class="item-title">Feast</div>
-          <div class="item-desc">Third full-length LP written and produced across diverse musical influences and collaborative sessions.</div>
-        </div>
-        <div class="item-arrow">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-        </div>
-      </a>
+        </a>
 
-      <!-- 7. TEDxUNC -->
-      <a href="https://medium.com/@allenmask/tedxunc-a435960aa83c" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-        <div class="item-content">
-          <div class="item-meta-row">
-            <span class="category-badge">Spoken Word / Talk</span>
-            <span class="item-year">2013</span>
+        <!-- 4. Loop Dreams -->
+        <a href="https://medium.com/@allenmask/loop-dreams-489e9b9ce46c" target="_blank" rel="noopener noreferrer" class="portfolio-item external-link">
+          <div class="item-content">
+            <div class="item-meta-row">
+              <span class="category-badge">Instrumentals</span>
+              <span class="item-year">2023</span>
+            </div>
+            <div class="item-title">Loop Dreams</div>
+            <div class="item-desc">A curated pack of instrumental beats, rhythmic studies, and sample-based creative exercises.</div>
           </div>
-          <div class="item-title">TEDxUNC: A Speech in Spoken Word</div>
-          <div class="item-desc">A celebrated live address delivered at TEDxUNC on fear, creative purpose, and finding your voice.</div>
-        </div>
-        <div class="item-arrow">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-        </div>
+          <div class="item-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </div>
+        </a>
+
+        <!-- 5. Pandemos -->
+        <a href="https://medium.com/@allenmask/music-pandemos-2022-c5b33864c150" target="_blank" rel="noopener noreferrer" class="portfolio-item external-link">
+          <div class="item-content">
+            <div class="item-meta-row">
+              <span class="category-badge">EP / Album</span>
+              <span class="item-year">2022</span>
+            </div>
+            <div class="item-title">Pandemos</div>
+            <div class="item-desc">First solo EP project capturing the emotional textures of isolation, deep focus, and sonic exploration.</div>
+          </div>
+          <div class="item-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </div>
+        </a>
+
+        <!-- 6. Feast -->
+        <a href="https://medium.com/@allenmask/feast-9081a4a64fb5" target="_blank" rel="noopener noreferrer" class="portfolio-item external-link">
+          <div class="item-content">
+            <div class="item-meta-row">
+              <span class="category-badge">Full LP</span>
+              <span class="item-year">2020</span>
+            </div>
+            <div class="item-title">Feast</div>
+            <div class="item-desc">Third full-length LP written and produced across diverse musical influences and collaborative sessions.</div>
+          </div>
+          <div class="item-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </div>
+        </a>
+
+        <!-- 7. TEDxUNC -->
+        <a href="https://medium.com/@allenmask/tedxunc-a435960aa83c" target="_blank" rel="noopener noreferrer" class="portfolio-item external-link">
+          <div class="item-content">
+            <div class="item-meta-row">
+              <span class="category-badge">Spoken Word / Talk</span>
+              <span class="item-year">2013</span>
+            </div>
+            <div class="item-title">TEDxUNC: A Speech in Spoken Word</div>
+            <div class="item-desc">A celebrated live address delivered at TEDxUNC on fear, creative purpose, and finding your voice.</div>
+          </div>
+          <div class="item-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </div>
+        </a>
+
+      </nav>
+
+      <!-- External Medium Link -->
+      <a href="https://medium.com/@allenmask" target="_blank" rel="noopener noreferrer" class="external-link-btn external-link">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>
+        <span>Follow &amp; Read on Medium &#8599;</span>
       </a>
-
-    </div>
-
-    <!-- External Medium Link -->
-    <a href="https://medium.com/@allenmask" target="_blank" rel="noopener noreferrer" class="external-link-btn">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>
-      <span>Follow &amp; Read on Medium ↗</span>
-    </a>
+    </main>
 
     <!-- Footer -->
-    <div class="bio-footer">
-      <a href="index.html" class="bio-badge">&copy; 2026 Allen Mask &middot; allenmask.com</a>
-    </div>
+    <footer class="bio-footer">
+      <a href="/" class="bio-badge">&copy; 2026 Allen Mask &middot; allenmask.com</a>
+    </footer>
 
   </div>
 
-  <script>
-    const toggleBtn = document.getElementById('themeToggle');
-    const moonIcon = document.getElementById('moonIcon');
-    const sunIcon = document.getElementById('sunIcon');
-
-    const savedTheme = localStorage.getItem('theme') || 'dark';
-    setTheme(savedTheme);
-
-    toggleBtn.addEventListener('click', () => {
-      const current = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
-      setTheme(current === 'dark' ? 'light' : 'dark');
-    });
-
-    function setTheme(theme) {
-      if (theme === 'light') {
-        document.documentElement.setAttribute('data-theme', 'light');
-        moonIcon.style.display = 'block';
-        sunIcon.style.display = 'none';
-      } else {
-        document.documentElement.setAttribute('data-theme', 'dark');
-        moonIcon.style.display = 'none';
-        sunIcon.style.display = 'block';
-      }
-      localStorage.setItem('theme', theme);
-    }
-  </script>
+  <script src="assets/site.js" defer></script>
 </body>
 </html>

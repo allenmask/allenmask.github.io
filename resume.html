@@ -2,23 +2,92 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Resume & Track Record | Allen Mask</title>
-  <meta name="description" content="Resume and career track record of Allen Mask — Partner at WestCap & Managing Partner at CōLab. Former leader at Sonos, Airbnb, Google, Goldman Sachs." />
-  <meta property="og:title" content="Resume & Track Record | Allen Mask" />
-  <meta property="og:description" content="Investor · Operator · Entrepreneur. Partner at WestCap & Managing Partner at CōLab." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume &amp; Track Record | Allen Mask</title>
+  <meta name="description" content="Resume and career track record of Allen Mask — Partner at WestCap and Managing Partner at CoLab. Former leader at Sonos, Airbnb, Google, and Goldman Sachs." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#0c0d10" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f4f4f6" media="(prefers-color-scheme: light)" />
+  <link rel="canonical" href="https://allenmask.com/resume" />
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://allenmask.com/llms.txt" />
+
+  <!-- Security & Referrer Hardening -->
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; object-src 'none'; upgrade-insecure-requests" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Allen Mask" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Resume &amp; Track Record | Allen Mask" />
+  <meta property="og:description" content="Partner at WestCap and Managing Partner at CoLab. Operating and investment track record across Sonos, Airbnb, Google, and Goldman Sachs." />
   <meta property="og:url" content="https://allenmask.com/resume" />
   <meta property="og:image" content="https://allenmask.com/assets/headshot.jpg" />
-  
-  <!-- Favicon / Brand Icon -->
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="1200" />
+  <meta property="og:image:alt" content="Portrait of Allen Mask" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Resume &amp; Track Record | Allen Mask" />
+  <meta name="twitter:description" content="Partner at WestCap and Managing Partner at CoLab. Operating and investment track record across Sonos, Airbnb, Google, and Goldman Sachs." />
+  <meta name="twitter:image" content="https://allenmask.com/assets/headshot.jpg" />
+  <meta name="twitter:image:alt" content="Portrait of Allen Mask" />
+
+  <!-- Structured Data: Connected ProfilePage + Person (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://allenmask.com/resume#webpage",
+        "url": "https://allenmask.com/resume",
+        "name": "Resume & Track Record | Allen Mask",
+        "dateModified": "2026-12-23",
+        "inLanguage": "en-US",
+        "isPartOf": { "@id": "https://allenmask.com/#website" },
+        "mainEntity": { "@id": "https://allenmask.com/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://allenmask.com/#person",
+        "name": "Allen Mask",
+        "url": "https://allenmask.com/",
+        "jobTitle": ["Partner, WestCap", "Managing Partner, CoLab"],
+        "worksFor": [
+          { "@type": "Organization", "name": "WestCap", "url": "https://www.westcap.com" },
+          { "@type": "Organization", "name": "CoLab" }
+        ],
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "University of North Carolina at Chapel Hill" },
+          { "@type": "Organization", "name": "Sonos" },
+          { "@type": "Organization", "name": "Airbnb" },
+          { "@type": "Organization", "name": "Google" },
+          { "@type": "Organization", "name": "Goldman Sachs" }
+        ],
+        "award": "Forbes 30 Under 30 (Marketing & Advertising)",
+        "sameAs": [
+          "https://www.linkedin.com/in/allenmask/",
+          "https://medium.com/@allenmask"
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Favicon / Brand Icons -->
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
   <link rel="shortcut icon" href="favicon.ico" />
-  
+  <link rel="manifest" href="site.webmanifest" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="assets/theme-init.js"></script>
 
   <style>
     :root {
@@ -69,9 +138,10 @@
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--bg);
       background-image: var(--bg-ambient);
-      background-attachment: fixed;
+      background-repeat: no-repeat;
       color: var(--text);
       min-height: 100vh;
+      min-height: 100dvh;
       display: flex;
       justify-content: center;
       align-items: flex-start;
@@ -79,9 +149,20 @@
       transition: background 0.3s ease, color 0.3s ease;
     }
 
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
     .bio-wrapper {
       width: 100%;
       max-width: 540px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    main {
       display: flex;
       flex-direction: column;
       gap: 24px;
@@ -107,6 +188,7 @@
       color: var(--text);
       text-decoration: none;
       backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       transition: all 0.2s ease;
     }
 
@@ -132,6 +214,7 @@
       justify-content: center;
       cursor: pointer;
       backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       transition: all 0.2s ease;
     }
 
@@ -165,6 +248,7 @@
       border-radius: var(--radius);
       padding: 22px;
       backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
       box-shadow: var(--shadow-card);
       font-size: 0.92rem;
       line-height: 1.6;
@@ -181,7 +265,7 @@
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--text-dim);
-      margin: 28px 0 12px 4px;
+      margin: 4px 0 -12px 4px;
     }
 
     .timeline-card {
@@ -189,6 +273,7 @@
       border: 1px solid var(--card-border);
       border-radius: var(--radius);
       backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
       box-shadow: var(--shadow-card);
       padding: 24px;
       display: flex;
@@ -269,13 +354,13 @@
       border: 1px solid var(--card-border);
       border-radius: var(--radius);
       backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
       text-decoration: none;
       color: var(--text);
       font-weight: 700;
       font-size: 0.92rem;
       box-shadow: var(--shadow-card);
       transition: all 0.2s ease;
-      margin-top: 8px;
     }
 
     .external-link-btn:hover {
@@ -285,7 +370,7 @@
 
     .bio-footer {
       text-align: center;
-      padding: 24px 0 8px;
+      padding: 12px 0 8px;
     }
 
     .bio-badge {
@@ -304,170 +389,147 @@
   <div class="bio-wrapper">
 
     <!-- Top Navigation -->
-    <div class="top-bar">
-      <a href="index.html" class="back-btn">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+    <header class="top-bar">
+      <a href="/" class="back-btn">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
         <span>Back</span>
       </a>
       <div class="top-actions">
-        <button class="btn-icon" id="themeToggle" title="Toggle Theme">
-          <svg id="moonIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-          <svg id="sunIcon" style="display:none;" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        <button type="button" class="btn-icon" id="themeToggle" title="Toggle Theme" aria-label="Toggle color theme" aria-pressed="false">
+          <svg aria-hidden="true" id="moonIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg aria-hidden="true" id="sunIcon" style="display:none;" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
         </button>
       </div>
-    </div>
+    </header>
 
-    <!-- Hero -->
-    <div class="page-hero">
-      <h1>Resume &amp; Experience</h1>
-      <div class="page-subtitle">Allen Mask &middot; Investor, Operator &amp; Entrepreneur</div>
-    </div>
+    <main>
+      <!-- Hero -->
+      <section class="page-hero">
+        <h1>Resume &amp; Experience</h1>
+        <div class="page-subtitle">Allen Mask &middot; Investor, Operator &amp; Entrepreneur</div>
+      </section>
 
-    <!-- Executive Summary -->
-    <div class="summary-card">
-      15+ years building and scaling global consumer and enterprise tech. Partner at <strong>WestCap</strong> and Managing Partner of <strong>CōLab</strong>, partnering hands-on with founders across growth equity, brand positioning, and native AI transformation.
-    </div>
+      <!-- Executive Summary -->
+      <section class="summary-card" aria-label="Executive summary">
+        15+ years building and scaling global consumer and enterprise tech. Partner at <strong>WestCap</strong> and Managing Partner of <strong>CoLab</strong>, partnering hands-on with founders across growth equity, brand positioning, and native AI transformation.
+      </section>
 
-    <!-- Experience Timeline -->
-    <div class="section-heading">Operating &amp; Investment Track Record</div>
-    <div class="timeline-card">
+      <!-- Experience Timeline -->
+      <h2 class="section-heading">Operating &amp; Investment Track Record</h2>
+      <section class="timeline-card" aria-label="Experience timeline">
 
-      <!-- WestCap & CōLab -->
-      <div class="role-block">
-        <div class="role-header">
-          <span class="company-name">WestCap &middot; CōLab</span>
-          <span class="role-period">2020 &ndash; Present</span>
-        </div>
-        <div class="role-title">Partner &middot; Managing Partner, CōLab</div>
-        <div class="role-details">
-          Leads WestCap's operating equity practice and creative studio CōLab. Partners with executive leadership across portfolio companies (Addepar, Hopper, Qualia, Dragos, Preply) to scale brand, GTM, and native AI integration. Co-authored empirical Harvard Business School research on brand valuation with Prof. Josh Lerner.
-        </div>
-        <div class="badge-tag-list">
-          <span class="badge-tag">Growth Equity</span>
-          <span class="badge-tag">AI Transformation</span>
-          <span class="badge-tag">Brand Strategy</span>
-        </div>
-      </div>
+        <!-- WestCap & CoLab -->
+        <article class="role-block">
+          <div class="role-header">
+            <span class="company-name">WestCap &middot; CoLab</span>
+            <span class="role-period">2020 &ndash; Present</span>
+          </div>
+          <div class="role-title">Partner &middot; Managing Partner, CoLab</div>
+          <div class="role-details">
+            Leads WestCap's operating equity practice and creative studio CoLab. Partners with executive leadership across portfolio companies (Addepar, Hopper, Qualia, Dragos, Preply) to scale brand, GTM, and native AI integration. Co-authored empirical Harvard Business School research on brand valuation with Prof. Josh Lerner.
+          </div>
+          <div class="badge-tag-list">
+            <span class="badge-tag">Growth Equity</span>
+            <span class="badge-tag">AI Transformation</span>
+            <span class="badge-tag">Brand Strategy</span>
+          </div>
+        </article>
 
-      <!-- Sonos -->
-      <div class="role-block">
-        <div class="role-header">
-          <span class="company-name">Sonos</span>
-          <span class="role-period">Executive Team</span>
-        </div>
-        <div class="role-title">VP, Marketing, Intelligence &amp; Partnerships &middot; Chief of Staff to CEO</div>
-        <div class="role-details">
-          Led marketing intelligence, strategic brand partnerships, and cross-functional operations alongside executive leadership during a high-growth scaling phase.
-        </div>
-      </div>
+        <!-- Sonos -->
+        <article class="role-block">
+          <div class="role-header">
+            <span class="company-name">Sonos</span>
+            <span class="role-period">Executive Team</span>
+          </div>
+          <div class="role-title">VP, Marketing, Intelligence &amp; Partnerships &middot; Chief of Staff to CEO</div>
+          <div class="role-details">
+            Led marketing intelligence, strategic brand partnerships, and cross-functional operations alongside executive leadership during a high-growth scaling phase through IPO.
+          </div>
+        </article>
 
-      <!-- Airbnb -->
-      <div class="role-block">
-        <div class="role-header">
-          <span class="company-name">Airbnb</span>
-          <span class="role-period">Product Leadership</span>
-        </div>
-        <div class="role-title">General Manager &middot; Head of Product Marketing</div>
-        <div class="role-details">
-          Founded and scaled Airbnb's global Product Marketing organization. Served as GM on the "Magical Trips" project, which launched <strong>Airbnb Experiences</strong> worldwide.
-        </div>
-      </div>
+        <!-- Airbnb -->
+        <article class="role-block">
+          <div class="role-header">
+            <span class="company-name">Airbnb</span>
+            <span class="role-period">Product Leadership</span>
+          </div>
+          <div class="role-title">General Manager &middot; Head of Product Marketing</div>
+          <div class="role-details">
+            Founded and scaled Airbnb's global Product Marketing organization. Served as GM on the "Magical Trips" project, which launched <strong>Airbnb Experiences</strong> worldwide.
+          </div>
+        </article>
 
-      <!-- Google -->
-      <div class="role-block">
-        <div class="role-header">
-          <span class="company-name">Google</span>
-          <span class="role-period">Brand &amp; Business Development</span>
-        </div>
-        <div class="role-title">Sales, Brand Strategy &amp; Growth</div>
-        <div class="role-details">
-          Drove brand, monetization, and consumer adoption across Google Search, YouTube, Android, and Google Play.
-        </div>
-      </div>
+        <!-- Google -->
+        <article class="role-block">
+          <div class="role-header">
+            <span class="company-name">Google</span>
+            <span class="role-period">Brand &amp; Business Development</span>
+          </div>
+          <div class="role-title">Sales, Brand Strategy &amp; Growth</div>
+          <div class="role-details">
+            Drove brand, monetization, and consumer adoption across Google Search, YouTube, Android, and Google Play.
+          </div>
+        </article>
 
-      <!-- Goldman Sachs -->
-      <div class="role-block">
-        <div class="role-header">
-          <span class="company-name">Goldman Sachs</span>
-          <span class="role-period">Investment Banking</span>
-        </div>
-        <div class="role-title">Analyst, Investment Banking Division</div>
-        <div class="role-details">
-          Advised high-growth technology and media companies on corporate finance, capital markets, and M&A transactions.
-        </div>
-      </div>
+        <!-- Goldman Sachs -->
+        <article class="role-block">
+          <div class="role-header">
+            <span class="company-name">Goldman Sachs</span>
+            <span class="role-period">Investment Banking</span>
+          </div>
+          <div class="role-title">Analyst, Investment Banking Division</div>
+          <div class="role-details">
+            Advised high-growth technology and media companies on corporate finance, capital markets, and M&amp;A transactions.
+          </div>
+        </article>
 
-    </div>
+      </section>
 
-    <!-- Honors & Education -->
-    <div class="section-heading">Education &amp; Recognition</div>
-    <div class="timeline-card">
-      <div class="role-block">
-        <div class="role-header">
-          <span class="company-name">Forbes 30 Under 30</span>
-          <span class="role-period">Honoree</span>
-        </div>
-        <div class="role-title">Marketing &amp; Advertising</div>
-        <div class="role-details">Recognized for leadership and innovation in consumer marketing and tech.</div>
-      </div>
+      <!-- Honors & Education -->
+      <h2 class="section-heading">Education &amp; Recognition</h2>
+      <section class="timeline-card" aria-label="Education and recognition">
+        <article class="role-block">
+          <div class="role-header">
+            <span class="company-name">Forbes 30 Under 30</span>
+            <span class="role-period">Honoree</span>
+          </div>
+          <div class="role-title">Marketing &amp; Advertising</div>
+          <div class="role-details">Recognized for leadership and innovation in consumer marketing and tech.</div>
+        </article>
 
-      <div class="role-block">
-        <div class="role-header">
-          <span class="company-name">UNC Chapel Hill</span>
-          <span class="role-period">BSBA</span>
-        </div>
-        <div class="role-title">Kenan-Flagler Business School &middot; Minor in Music</div>
-        <div class="role-details">Business administration and jazz composition. Guest lecturer &amp; mentor at Kenan-Flagler Entrepreneurs Lab.</div>
-      </div>
+        <article class="role-block">
+          <div class="role-header">
+            <span class="company-name">UNC Chapel Hill</span>
+            <span class="role-period">BSBA</span>
+          </div>
+          <div class="role-title">Kenan-Flagler Business School &middot; Minor in Music</div>
+          <div class="role-details">Business administration and jazz composition. Guest lecturer &amp; mentor at Kenan-Flagler Entrepreneurs Lab.</div>
+        </article>
 
-      <div class="role-block">
-        <div class="role-header">
-          <span class="company-name">AICP Awards</span>
-          <span class="role-period">Jury Member</span>
-        </div>
-        <div class="role-title">Commercial &amp; Film Craft</div>
-        <div class="role-details">Juror evaluating excellence in creative production and storytelling.</div>
-      </div>
-    </div>
+        <article class="role-block">
+          <div class="role-header">
+            <span class="company-name">AICP Awards</span>
+            <span class="role-period">Jury Member</span>
+          </div>
+          <div class="role-title">Commercial &amp; Film Craft</div>
+          <div class="role-details">Juror evaluating excellence in creative production and storytelling.</div>
+        </article>
+      </section>
 
-    <!-- External Full LinkedIn Link -->
-    <a href="https://www.linkedin.com/in/allenmask/" target="_blank" rel="noopener noreferrer" class="external-link-btn">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.2a1.65 1.65 0 0 0-1.66 1.66 1.66 1.66 0 0 0 1.66 1.66 1.65 1.65 0 0 0 1.65-1.66A1.65 1.65 0 0 0 7.83 6.2Z"/></svg>
-      <span>Connect &amp; View Full Profile on LinkedIn ↗</span>
-    </a>
+      <!-- External Full LinkedIn Link -->
+      <a href="https://www.linkedin.com/in/allenmask/" target="_blank" rel="noopener noreferrer" class="external-link-btn external-link">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.2a1.65 1.65 0 0 0-1.66 1.66 1.66 1.66 0 0 0 1.66 1.66 1.65 1.65 0 0 0 1.65-1.66A1.65 1.65 0 0 0 7.83 6.2Z"/></svg>
+        <span>Connect &amp; View Full Profile on LinkedIn &#8599;</span>
+      </a>
+    </main>
 
     <!-- Footer -->
-    <div class="bio-footer">
-      <a href="index.html" class="bio-badge">&copy; 2026 Allen Mask &middot; allenmask.com</a>
-    </div>
+    <footer class="bio-footer">
+      <a href="/" class="bio-badge">&copy; 2026 Allen Mask &middot; allenmask.com</a>
+    </footer>
 
   </div>
 
-  <script>
-    const toggleBtn = document.getElementById('themeToggle');
-    const moonIcon = document.getElementById('moonIcon');
-    const sunIcon = document.getElementById('sunIcon');
-
-    const savedTheme = localStorage.getItem('theme') || 'dark';
-    setTheme(savedTheme);
-
-    toggleBtn.addEventListener('click', () => {
-      const current = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
-      setTheme(current === 'dark' ? 'light' : 'dark');
-    });
-
-    function setTheme(theme) {
-      if (theme === 'light') {
-        document.documentElement.setAttribute('data-theme', 'light');
-        moonIcon.style.display = 'block';
-        sunIcon.style.display = 'none';
-      } else {
-        document.documentElement.setAttribute('data-theme', 'dark');
-        moonIcon.style.display = 'none';
-        sunIcon.style.display = 'block';
-      }
-      localStorage.setItem('theme', theme);
-    }
-  </script>
+  <script src="assets/site.js" defer></script>
 </body>
 </html>
