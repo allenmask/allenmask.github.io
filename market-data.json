@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-23T17:36:38Z",
+  "updatedAt": "2026-12-23T19:32:04Z",
   "SONO": {
-    "price": "$20.12",
-    "netChange": "-0.45",
-    "percentageChange": "-2.20%",
+    "price": "$20.09",
+    "netChange": "-0.47",
+    "percentageChange": "-2.31%",
     "direction": "down",
     "timestamp": "Dec 23, 2026"
   },
   "ABNB": {
-    "price": "$183.53",
-    "netChange": "-1.08",
-    "percentageChange": "-0.58%",
+    "price": "$183.28",
+    "netChange": "-1.32",
+    "percentageChange": "-0.72%",
     "direction": "down",
     "timestamp": "Dec 23, 2026"
   },
   "GOOGL": {
-    "price": "$288.15",
-    "netChange": "-1.76",
-    "percentageChange": "-0.61%",
+    "price": "$289.33",
+    "netChange": "-0.59",
+    "percentageChange": "-0.20%",
     "direction": "down",
     "timestamp": "Dec 23, 2026"
   },
   "GS": {
-    "price": "$807.53",
-    "netChange": "-3.95",
-    "percentageChange": "-0.49%",
-    "direction": "down",
+    "price": "$812.67",
+    "netChange": "+1.19",
+    "percentageChange": "+0.15%",
+    "direction": "up",
     "timestamp": "Dec 23, 2026"
   }
 }
