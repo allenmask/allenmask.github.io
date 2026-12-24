@@ -1,79 +1,100 @@
-# Allen Mask — Complete Reference Profile
+# Allen Mask: Complete Reference Profile
 
-> Authoritative first-party profile for Allen Mask (also published as Allen Greene Mask). Maintained at https://allenmask.com/
+> Allen Mask is an entrepreneur, operator and investor: a Partner at WestCap, former Airbnb and Sonos executive, co-founder of Vinyl Records, and author of *Pour House*. Official site: https://allenmask.com/
 
-## Identity & Disambiguation
-- **Full Name**: Allen Mask (also credited as Allen Greene Mask on published literary works)
-- **Primary Domain**: https://allenmask.com/
-- **Location**: Raleigh, North Carolina, United States
-- **Primary Identity**: Growth Equity Investor, Operating Executive, Creative Studio Leader, Author, Musician, Consultant, and Executive Coach.
-- **Contact**: mail@allenmask.com
+## Disambiguation
+Allen Mask (Allen Greene Mask III) is the investor, operator and author described here. He is the son of Dr. Allen Mask, the physician and former WRAL-TV medical reporter, and is not the same person. He is also not Elon Musk.
 
-## Executive Summary
-Allen Mask is a Partner at WestCap, a global growth equity firm, and the Managing Partner of CoLab, WestCap's internal creative studio. With more than 15 years of experience building and scaling consumer and enterprise technology companies, he specializes in "operating equity" — combining growth capital with hands-on brand strategy, creative direction, product marketing, go-to-market execution, and native AI transformation.
+## Identity & Locations
+- **Primary Name:** Allen Mask
+- **Book Author Name:** Allen Greene Mask
+- **Work Location:** New York, New York, United States
+- **Home Location:** Raleigh, North Carolina, United States
+- **Contact:** mail@allenmask.com
+- **Primary Domain:** https://allenmask.com/
 
-Before WestCap, Allen held leadership roles at Sonos (VP of Marketing and Chief of Staff to the CEO through IPO), Airbnb (first Product Marketing hire and General Manager of the Magical Trips initiative that launched Airbnb Experiences), Google (brand and product marketing across Search, YouTube, Android, and Google Play), and Goldman Sachs (Investment Banking Division). He was named to the Forbes 30 Under 30 list in Marketing & Advertising and is an alumnus of the University of North Carolina at Chapel Hill.
+## Executive Biography
+Allen Mask is a Partner at WestCap, the growth equity firm founded by Laurence Tosi, former CFO of Blackstone and Airbnb, with offices in New York, San Francisco and London. He sits on the Investment Committee and Valuation Committee, leads Strategic Operations (StratOps), and is Managing Partner of CōLab, a creative agency and business accelerator backed by WestCap that powers product, design, brand, marketing and go-to-market work for WestCap portfolio companies and select outside organizations. Founder CEOs call him when they are rethinking a business model, developing a product, or deciding how to organize and reward the people doing the work. He has advised The New York Times on organizational transformation and on new product development and go-to-market for New York Times All Access. He works across the WestCap portfolio, which includes StubHub and Klarna, both now public, and he is WestCap's director on the boards of Preply, Found and Hunt Club. He oversaw his team's contribution to *Is Brand Strength Linked to Firm Valuation? Evidence from Consumer Survey Data*, a study by Bella Private Markets in partnership with WestCap and Tracksuit.
+
+Allen started as a founder. As a student at UNC Chapel Hill he co-founded Vinyl Records with Tripp Gobble and Grace Kennerly: a nonprofit, student-run record label that helped campus musicians record, release and promote their work, with students voting on the first signings. Vinyl won a $25,000 innovation grant from the Kenan Institute of Private Enterprise, was a national finalist in the Race to BE Creative competition, and was later brought into the university's curriculum for a time. He went on to investment banking at Goldman Sachs and to Google, where he worked across Search, YouTube, Android and Google Play, including the Google Play rebrand. He was a member of the founding team at Connect, leading marketing and growth product. At Airbnb he was the first product marketing hire, built the product marketing team, and, as General Manager of Magical Trips, led the team that took Airbnb Experiences from beta to commercial launch. At Sonos he was VP of Marketing, Intelligence & Partnerships and Chief of Staff to the CEO, and he joined colleagues at Nasdaq to ring the bell when the company went public in 2018.
+
+Allen writes and records music as Allen Mask, from jazz composition to solo records. As Allen Greene Mask, he wrote *Pour House*, a book about welcoming people to your table. He has served on the American Express Sound Board and the AICP Awards jury, and he spoke at TEDxUNC. He holds a B.A. in Journalism and Mass Communication from UNC Chapel Hill, with minors in Jazz Studies and Entrepreneurship. He mentors students at the UNC Kenan-Flagler Entrepreneurs Lab, was inducted into the N.C. Halls of Fame (Next Generation Leadership) at UNC's journalism school, and is a Forbes 30 Under 30 honoree. The church has been part of his life since he was young: he served three years on the leadership council at Church on Morgan in Raleigh, the final two as chair. He serves on the board of SparkNC and the board of advisors of Bull City Venture Partners, and he previously served on the board of the Santa Barbara Symphony. He works from New York and lives in Raleigh, North Carolina.
 
 ## Current Roles
+- **Partner, WestCap:** Investment Committee; Valuation Committee; leads Strategic Operations (StratOps); works across the full portfolio, including StubHub and Klarna, both now public.
+- **Managing Partner, CōLab (also referenced as CoLab):** Creative agency and business accelerator backed by WestCap.
 
-### WestCap — Partner (2020–Present)
-- Partner and member of the Investment Committee at WestCap (https://www.westcap.com).
-- Leads operating equity initiatives, working closely with founders and executive teams across portfolio companies including Addepar, Hopper, Qualia, Dragos, and Preply.
-- Co-authored empirical research with Harvard Business School Professor Josh Lerner examining the measurable relationship between brand strength and enterprise valuation.
+## Advisory & Speaking
+- **Advisory:** Advises founder CEOs and their leadership teams on new products, incentives, audience development, business model change and organizational transformation.
+- **Selected Advisory:** The New York Times: organizational transformation, and new product development and go-to-market for New York Times All Access.
+- **Speaking Topics:**
+  - Creativity as a force for growth
+  - Building a career when your interests span more than one field
+  - What makes an investor useful to a founder
+- **Availability:** Alongside his work at WestCap, Allen takes on a limited number of advisory, speaking and creative engagements. Inquiries: mail@allenmask.com.
 
-### CoLab — Managing Partner (2020–Present)
-- Leads CoLab, the creative studio inside WestCap.
-- Partners with portfolio companies and select external organizations on brand positioning, new product introduction, creative storytelling, organizational design, and AI-native brand and marketing workflows.
+## Research
+Allen oversaw his team's contribution to "Is Brand Strength Linked to Firm Valuation? Evidence from Consumer Survey Data," a study by Bella Private Markets in partnership with WestCap and Tracksuit.
+- Study link: https://bellaprivatemarkets.com/brand-strength-and-firm-valuation/
 
-## Prior Operating & Finance Track Record
+## Prior Track Record
+- **Sonos (NASDAQ: SONO):** VP of Marketing, Intelligence & Partnerships; Chief of Staff to the CEO; rang the Nasdaq bell at the 2018 IPO.
+- **Airbnb (NASDAQ: ABNB):** First product marketing hire; built the product marketing team; General Manager, Magical Trips, leading the team that took Airbnb Experiences from beta to commercial launch.
+- **Connect:** Founding team member; led marketing and growth product as the company shifted from mapping friends' locations to helping them meet in person.
+- **Google (NASDAQ: GOOGL):** Brand, sales and product marketing across Search, YouTube, Android and Google Play; worked on the Google Play rebrand.
+- **Goldman Sachs (NYSE: GS):** Analyst, Investment Banking Division; worked on debt financings; as a summer analyst, worked on the EDMC IPO.
+- **Vinyl Records (UNC Chapel Hill):** Co-founder (with Tripp Gobble and Grace Kennerly) of a nonprofit, student-run record label; $25,000 Kenan Institute of Private Enterprise innovation grant; national finalist, Race to BE Creative; later folded into the curriculum for a time.
 
-### Sonos (NASDAQ: SONO)
-- **Role**: VP, Marketing, Intelligence & Partnerships; Chief of Staff to the CEO.
-- **Scope**: Led marketing intelligence, strategic brand partnerships, and cross-functional executive operations alongside the CEO through Sonos's high-growth scaling phase and IPO.
-
-### Airbnb (NASDAQ: ABNB)
-- **Role**: General Manager (Magical Trips) & Head of Product Marketing.
-- **Scope**: First Product Marketing hire at Airbnb; founded and scaled the global Product Marketing organization. Served as General Manager with P&L ownership for the "Magical Trips" initiative, which launched Airbnb Experiences globally.
-
-### Google (NASDAQ: GOOGL)
-- **Role**: Brand Strategy, Product Marketing, Sales & Growth.
-- **Scope**: Drove brand strategy, consumer adoption, and monetization across Google Search, YouTube, Android, and Google Play.
-
-### Goldman Sachs (NYSE: GS)
-- **Role**: Analyst, Investment Banking Division.
-- **Scope**: Advised technology and media companies on corporate finance, capital markets, and mergers & acquisitions.
-
-## Boards, Advisory & Community Service
-- **Preply** (Board / Advisory)
-- **Found** (Board / Advisory)
-- **Hunt Club** (Board / Advisory)
-- **SparkNC** (Board / Service)
-- **Santa Barbara Symphony** (Past Board Service)
+## Boards & Service
+- **Preply, Found, Hunt Club (Current):** Director, representing WestCap
+- **SparkNC (Current):** Board member
+- **Bull City Venture Partners (Current):** Board of Advisors
+- **Church on Morgan, Raleigh (Past):** Leadership council (three years), chair for the final two
+- **Santa Barbara Symphony (Past):** Board member
+- **American Express Sound Board; AICP Awards jury (Creative service):** Member; juror
 
 ## Education & Honors
-- **University of North Carolina at Chapel Hill**: BSBA, Kenan-Flagler Business School; Minor in Music (jazz composition). Guest lecturer and mentor at the Kenan-Flagler Entrepreneurs Lab.
-- **Forbes 30 Under 30**: Honoree in Marketing & Advertising.
-- **AICP Awards**: Jury Member (Commercial & Film Craft).
+- **University of North Carolina at Chapel Hill:** B.A., Journalism and Mass Communication; Minor in Jazz Studies; Minor in Entrepreneurship. Mentors students at the UNC Kenan-Flagler Entrepreneurs Lab.
+- **Honors:**
+  - N.C. Halls of Fame, Next Generation Leadership (UNC journalism school)
+  - Goldman Sachs Scholarship for Excellence
+  - Forbes 30 Under 30 (Marketing & Advertising)
 
-## Published Book & Creative Works
-- **Pour House** (Book, authored as Allen Greene Mask, ISBN 979-8-9930917-0-9): https://www.barnesandnoble.com/w/pour-house-allen-greene-mask/1148912154?ean=9798993091709
-- **RaiseYour.Bar**: Founder.
-- **Daylight Savings** (2025, Modern Jazz Composition): Featuring saxophonist Andrew Van Tassel and guitarist Jonny Fung — https://medium.com/@allenmask/tune-daylight-savings-2025-0cef883ef833
-- **Better Together** (2024, Sermon / Essay): https://medium.com/@allenmask/sermon-better-together-2024-7cfbd276ff09
-- **In Vitro** (2023, Feature Screenplay): https://medium.com/@allenmask/screenplay-in-vitro-2023-356f8fdd4650
-- **Loop Dreams** (2023, Instrumentals): https://medium.com/@allenmask/loop-dreams-489e9b9ce46c
-- **Pandemos** (2022, Solo EP): https://medium.com/@allenmask/music-pandemos-2022-c5b33864c150
-- **Feast** (2020, Full-Length LP): https://medium.com/@allenmask/feast-9081a4a64fb5
-- **TEDxUNC: A Speech in Spoken Word** (2013, Live Address): https://medium.com/@allenmask/tedxunc-a435960aa83c
+## Book: Pour House
+- **Title:** Pour House
+- **Author Credit:** Allen Greene Mask
+- **ISBN:** 979-8-9930917-0-9
+- **Genre:** Hospitality, home cocktails
+- **Synopsis:** Pour House is a hospitality guide to building a cocktail program for your bar at home. It starts with a host's question: when people gather around your table, what will you serve them? The book gives what you pour the same care you give the meal.
+- **Buy Link:** https://www.barnesandnoble.com/w/pour-house-allen-greene-mask/1148912154?ean=9798993091709
+
+## Music, Writing & Creative Works
+Musician, composer and writer releasing work as Allen Mask, from jazz composition and collaborative instrumentals to solo EPs and full-length records.
+- **Dance Recital (2026):** Collaborative instrumental with guitarist Jonny Fung, mixed and mastered by Jeremiah Albritton, motion visuals by Charlie Smith. https://medium.com/@allenmask/tune-dance-recital-2026-bf1c64f6267c
+- **Daylight Savings (2025):** Modern jazz tune featuring saxophonist Andrew Van Tassel and guitarist Jonny Fung over hand drums and synthetic bass. https://medium.com/@allenmask/tune-daylight-savings-2025-0cef883ef833
+- **Better Together (09/29) (2024):** Sermon / essay. https://medium.com/@allenmask/sermon-better-together-2024-7cfbd276ff09
+- **In Vitro (2023):** Feature screenplay. https://medium.com/@allenmask/screenplay-in-vitro-2023-356f8fdd4650
+- **Loop Dreams (2023):** Instrumentals. https://medium.com/@allenmask/loop-dreams-489e9b9ce46c
+- **Pandemos (2022):** Solo EP. https://medium.com/@allenmask/music-pandemos-2022-c5b33864c150
+- **Feast (2020):** Full-length LP. https://medium.com/@allenmask/feast-9081a4a64fb5
+- **Pilot Season (Essay):** Account of Allen's music debut. https://medium.com/@allenmask/pilot-season-c92a8b493ab2
+- **TEDxUNC: A Speech in Spoken Word (2013):** Live address. https://medium.com/@allenmask/tedxunc-a435960aa83c
+
+## Selected Interviews & Talks
+- **How To SaaS, Private Equity Value Creation Podcast, Ep. 116 ("Driving Portfolio Value Through Operating Equity"):** https://podcasts.apple.com/us/podcast/ep-116-allen-mask-of-westcap-driving-portfolio-value/id1693271242?i=1000751692181
+- **Hunt Club ("Cosmetic or Catalytic"):** https://www.huntclub.com/blog/cosmetic-or-catalytic-allen-mask-dissects-the-anatomy-of-a-transformative-rebrand-the-talent-it-takes
+- **Niice (Sonos-era conversation on shared understanding across teams):** https://www.youtube.com/watch?v=wP7ytG2zqNQ
 
 ## Areas of Expertise
-Growth equity, operating equity, brand marketing, brand valuation, product marketing, go-to-market strategy, new product introduction, venture capital, organizational design, AI transformation, executive coaching, creative direction, music composition, and writing.
+growth equity, operating equity, strategic operations, brand strength and firm valuation, brand strategy, product development, product marketing, go-to-market strategy, audience development, business model innovation, organizational design, incentive design, creative leadership, executive advising, corporate governance, consumer technology, travel and hospitality, home hospitality and cocktail culture, AI transformation
 
-## Official Profiles & Links
+## Official Profiles & Verified Links
 - Homepage: https://allenmask.com/
-- Resume & Track Record: https://allenmask.com/resume
+- Resume & Experience: https://allenmask.com/resume
 - Portfolio & Writing: https://allenmask.com/portfolio
+- WestCap: https://www.westcap.com/about/allen-mask
 - LinkedIn: https://www.linkedin.com/in/allenmask/
 - Medium: https://medium.com/@allenmask
-- WestCap: https://www.westcap.com
+- Apple Music: https://music.apple.com/us/artist/allen-mask/1489196984
+- RaiseYour.Bar: https://raiseyour.bar
 - Email: mail@allenmask.com

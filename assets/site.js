@@ -85,7 +85,7 @@
         try {
           await navigator.share({
             title: 'Allen Mask',
-            text: 'Growth Investor. Tech Alum.',
+            text: 'Entrepreneur. Operator. Investor.',
             url: shareUrl
           });
           return;
