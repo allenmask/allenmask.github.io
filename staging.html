@@ -57,7 +57,7 @@
         "url": "https://allenmask.com/",
         "name": "Allen Mask | Entrepreneur, Operator & Investor | WestCap",
         "dateCreated": "2026-09-05T00:00:00Z",
-        "dateModified": "2026-12-24T17:00:00Z",
+        "dateModified": "2026-12-27T14:25:00Z",
         "inLanguage": "en-US",
         "isPartOf": { "@id": "https://allenmask.com/#website" },
         "mainEntity": { "@id": "https://allenmask.com/#person" }
@@ -73,6 +73,12 @@
         "identifier": "allenmask",
         "disambiguatingDescription": "Investor, operator and author of Pour House; Partner at WestCap. Son of Dr. Allen Mask, the physician and former WRAL-TV medical reporter; not the same person.",
         "url": "https://allenmask.com/",
+        "mainEntityOfPage": "https://allenmask.com/cv",
+        "subjectOf": {
+          "@type": "ProfilePage",
+          "url": "https://allenmask.com/cv",
+          "name": "Allen Mask | CV"
+        },
         "email": "mailto:mail@allenmask.com",
         "image": {
           "@type": "ImageObject",
@@ -402,6 +408,14 @@
       color: var(--text);
     }
 
+    .name-link,
+    .name-link:hover,
+    .name-link:active,
+    .name-link:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+
     .verified-check {
       color: #38bdf8;
       display: inline-flex;
@@ -699,10 +713,6 @@
 
     .link-card:hover .link-arrow {
       color: var(--text);
-      transform: translateX(3px);
-    }
-
-    .link-card.external-link:hover .link-arrow {
       transform: translateX(3px) translateY(-3px);
     }
 
@@ -731,7 +741,11 @@
     /* Footer */
     .bio-footer {
       text-align: center;
-      padding: 8px 0 0;
+      padding: 14px 0 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
     }
 
     .bio-badge {
@@ -746,6 +760,28 @@
     }
 
     .bio-badge:hover {
+      color: var(--text);
+    }
+
+    .footer-sep {
+      font-size: 0.72rem;
+      color: var(--text-dim);
+      opacity: 0.45;
+      user-select: none;
+    }
+
+    .footer-cv {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      opacity: 0.65;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      transition: opacity 0.2s ease, color 0.2s ease;
+    }
+
+    .footer-cv:hover {
+      opacity: 1;
       color: var(--text);
     }
 
@@ -795,12 +831,10 @@
       margin-left: 8px;
     }
 
-    /* Contact Icon Button + Microcopy */
+    /* Minimal Contact Icon Button */
     .contact-bar {
       display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 8px;
+      justify-content: center;
       margin-top: 6px;
     }
 
@@ -826,13 +860,6 @@
       color: var(--text);
       border-color: var(--text-dim);
       transform: scale(1.08) translateY(-2px);
-    }
-
-    .contact-microcopy {
-      font-size: 0.76rem;
-      font-weight: 500;
-      color: var(--text-dim);
-      letter-spacing: 0.01em;
     }
 
     /* Brand Avatar (High-contrast circular AM mark) */
@@ -933,16 +960,16 @@
         </div>
 
         <div class="name-title-row">
-          <h1>Allen Mask</h1>
+          <h1><a href="/cv" class="name-link">Allen Mask</a></h1>
           <span class="verified-check" title="Verified" aria-label="Verified profile">
             <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
           </span>
         </div>
 
         <div class="bio-tagline">
-          <div class="tagline-primary">Entrepreneur. Operator. Investor.</div>
-          <div class="tagline-secondary">Author. Musician. Advisor.</div>
-          <div class="tagline-tickers" aria-label="Former public companies: Sonos, Airbnb, Google, Goldman Sachs">
+          <div class="tagline-primary">Growth Investor. Tech Alum.</div>
+          <div class="tagline-secondary">Creator. Consultant. Coach.</div>
+          <div class="tagline-tickers" aria-label="Sonos, Airbnb, Google, Goldman Sachs">
             <span class="ticker-pill" data-ticker="SONO" title="Sonos · NASDAQ: SONO">
               <span class="ticker-dot status-neutral" aria-hidden="true"></span>
               <span>SONO</span>
@@ -966,15 +993,15 @@
       <!-- Primary 3 Links Stack -->
       <nav class="links-stack" aria-label="Primary links">
 
-        <!-- 1. Resume -> First-party /resume -->
-        <a href="/resume" class="link-card">
+        <!-- 1. Resume -> LinkedIn -->
+        <a href="https://www.linkedin.com/in/allenmask/" target="_blank" rel="noopener noreferrer" class="link-card external-link">
           <div class="link-left">
             <div class="link-icon-box">
-              <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.2a1.65 1.65 0 0 0-1.66 1.66 1.66 1.66 0 0 0 1.66 1.66 1.65 1.65 0 0 0 1.65-1.66A1.65 1.65 0 0 0 7.83 6.2Z"/></svg>
             </div>
             <div class="link-info">
               <div class="link-title">Resume</div>
-              <div class="link-sub">Operating &amp; Investment Record</div>
+              <div class="link-sub">Professional Work</div>
             </div>
           </div>
           <div class="link-arrow" aria-hidden="true">
@@ -982,15 +1009,15 @@
           </div>
         </a>
 
-        <!-- 2. Portfolio -> First-party /portfolio -->
-        <a href="/portfolio" class="link-card">
+        <!-- 2. Portfolio -> Medium -->
+        <a href="https://medium.com/@allenmask" target="_blank" rel="noopener noreferrer" class="link-card external-link">
           <div class="link-left">
             <div class="link-icon-box">
-              <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>
             </div>
             <div class="link-info">
               <div class="link-title">Portfolio</div>
-              <div class="link-sub">Book, Music, Writing &amp; Talks</div>
+              <div class="link-sub">Creative Works</div>
             </div>
           </div>
           <div class="link-arrow" aria-hidden="true">
@@ -1019,12 +1046,11 @@
 
       </nav>
 
-      <!-- Minimal Contact Icon Button + Microcopy -->
+      <!-- Minimal Contact Icon Button -->
       <div class="contact-bar">
         <a id="emailBtn" href="mailto:mail@allenmask.com" class="contact-icon-btn" title="mail@allenmask.com (click to email and copy)" aria-label="Email Allen Mask at mail@allenmask.com">
           <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
         </a>
-        <div class="contact-microcopy">Speaking, advisory, board and creative inquiries</div>
       </div>
     </main>
 
@@ -1033,6 +1059,8 @@
       <a href="https://allenmask.com/" class="bio-badge">
         <span>&copy; 2026 Allen Mask</span>
       </a>
+      <span class="footer-sep" aria-hidden="true">&middot;</span>
+      <a href="/cv" class="footer-cv">CV</a>
     </footer>
 
   </div>

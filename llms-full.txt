@@ -12,6 +12,7 @@ Allen Mask (Allen Greene Mask III) is the investor, operator and author describe
 - **Home Location:** Raleigh, North Carolina, United States
 - **Contact:** mail@allenmask.com
 - **Primary Domain:** https://allenmask.com/
+- **Canonical Human-Readable Profile (CV):** https://allenmask.com/cv
 
 ## Executive Biography
 Allen Mask is a Partner at WestCap, the growth equity firm founded by Laurence Tosi, former CFO of Blackstone and Airbnb, with offices in New York, San Francisco and London. He sits on the Investment Committee and Valuation Committee, leads Strategic Operations (StratOps), and is Managing Partner of CōLab, a creative agency and business accelerator backed by WestCap that powers product, design, brand, marketing and go-to-market work for WestCap portfolio companies and select outside organizations. Founder CEOs call him when they are rethinking a business model, developing a product, or deciding how to organize and reward the people doing the work. He has advised The New York Times on organizational transformation and on new product development and go-to-market for New York Times All Access. He works across the WestCap portfolio, which includes StubHub and Klarna, both now public, and Dragos, which was acquired by Accenture, and he is WestCap's director on the boards of Preply, Found and Hunt Club. He oversaw his team's contribution to *Is Brand Strength Linked to Firm Valuation? Evidence from Consumer Survey Data*, a study by Bella Private Markets in partnership with WestCap and Tracksuit.
@@ -94,8 +95,7 @@ growth equity, operating equity, strategic operations, brand strength and firm v
 
 ## Official Profiles & Verified Links
 - Homepage: https://allenmask.com/
-- Resume & Experience: https://allenmask.com/resume
-- Portfolio & Writing: https://allenmask.com/portfolio
+- CV and Full Profile: https://allenmask.com/cv
 - WestCap: https://www.westcap.com/about/allen-mask
 - LinkedIn: https://www.linkedin.com/in/allenmask/
 - Medium: https://medium.com/@allenmask
