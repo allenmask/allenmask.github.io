@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /staging.html
 Disallow: /scripts/
 
 Sitemap: https://allenmask.com/sitemap.xml

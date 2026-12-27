@@ -48,7 +48,7 @@
         "url": "https://allenmask.com/cv",
         "name": "Allen Mask | CV | Entrepreneur, Operator & Investor",
         "dateCreated": "2026-12-27T14:25:00Z",
-        "dateModified": "2026-12-27T16:05:00Z",
+        "dateModified": "2026-12-27T22:30:00Z",
         "inLanguage": "en-US",
         "isPartOf": { "@id": "https://allenmask.com/#website" },
         "mainEntity": { "@id": "https://allenmask.com/#person" }
@@ -62,7 +62,7 @@
           "Allen Greene Mask III"
         ],
         "identifier": "allenmask",
-        "disambiguatingDescription": "Partner at WestCap, Managing Partner of CōLab, former Google, Airbnb and Sonos executive, author of Pour House and musician. Son of Dr. Allen Mask Jr., physician and WRAL-TV medical reporter, and Dr. Deirdre Vance Batch; not the same person as Dr. Allen Mask Jr.",
+        "disambiguatingDescription": "Partner at WestCap and Managing Partner of CōLab; former Google, Airbnb and Sonos executive; author of Pour House and musician. Not the same person as his father, Dr. Allen Mask Jr., the Raleigh physician and WRAL-TV medical reporter.",
         "url": "https://allenmask.com/",
         "mainEntityOfPage": "https://allenmask.com/cv",
         "email": "mailto:mail@allenmask.com",
@@ -80,6 +80,7 @@
         "worksFor": [
           {
             "@type": "Organization",
+            "@id": "https://www.westcap.com/#organization",
             "name": "WestCap",
             "url": "https://www.westcap.com",
             "founder": {
@@ -92,6 +93,8 @@
             "@type": "Organization",
             "name": "CōLab",
             "alternateName": "CoLab",
+            "url": "https://www.colabgroup.com",
+            "parentOrganization": { "@id": "https://www.westcap.com/#organization" },
             "description": "Creative agency and business accelerator backed by WestCap."
           }
         ],
@@ -104,22 +107,80 @@
           { "@type": "Place", "name": "San Francisco, California, United States" },
           { "@type": "Place", "name": "London, United Kingdom" }
         ],
+        "parent": [
+          { "@type": "Person", "name": "Dr. Allen Mask Jr." },
+          { "@type": "Person", "name": "Dr. Deirdre Vance Batch" }
+        ],
+        "sibling": [
+          { "@type": "Person", "name": "Sydney Batch", "sameAs": "https://www.ncleg.gov/Members/Biography/S/434" },
+          { "@type": "Person", "name": "Deirdre Mask", "sameAs": "https://www.deirdremask.com/" },
+          { "@type": "Person", "name": "Dr. Bryan Batch" },
+          { "@type": "Person", "name": "Kenny Batch" },
+          { "@type": "Person", "name": "Alex Mask" }
+        ],
         "alumniOf": [
           { "@type": "CollegeOrUniversity", "name": "University of North Carolina at Chapel Hill" },
           { "@type": "CollegeOrUniversity", "name": "London School of Economics" },
-          { "@type": "CollegeOrUniversity", "name": "Berklee College of Music" },
-          { "@type": "Organization", "name": "Goldman Sachs" },
-          { "@type": "Organization", "name": "Google" },
-          { "@type": "Organization", "name": "Connect" },
-          { "@type": "Organization", "name": "Airbnb" },
-          { "@type": "Organization", "name": "Sonos" }
+          { "@type": "CollegeOrUniversity", "name": "Berklee College of Music" }
+        ],
+        "hasOccupation": [
+          {
+            "@type": "Occupation",
+            "name": "Investment Banking Analyst",
+            "description": "Goldman Sachs"
+          },
+          {
+            "@type": "Occupation",
+            "name": "Sales, YouTube agency solutions, Android brand and creative, Google Play product marketing",
+            "description": "Google"
+          },
+          {
+            "@type": "Occupation",
+            "name": "Director of Marketing and Growth",
+            "description": "Connect"
+          },
+          {
+            "@type": "Occupation",
+            "name": "Head of Global Product Marketing; General Manager, Magical Trips",
+            "description": "Airbnb"
+          },
+          {
+            "@type": "Occupation",
+            "name": "VP, Marketing, Intelligence and Partnerships; Chief of Staff to the CEO",
+            "description": "Sonos"
+          }
         ],
         "memberOf": [
-          { "@type": "Organization", "name": "Preply" },
-          { "@type": "Organization", "name": "Found" },
-          { "@type": "Organization", "name": "Hunt Club" },
-          { "@type": "Organization", "name": "SparkNC" },
-          { "@type": "Organization", "name": "Bull City Venture Partners" }
+          {
+            "@type": "OrganizationRole",
+            "roleName": "Board member, representing WestCap",
+            "memberOf": { "@type": "Organization", "name": "Preply" }
+          },
+          {
+            "@type": "OrganizationRole",
+            "roleName": "Board member, representing WestCap",
+            "memberOf": { "@type": "Organization", "name": "Found" }
+          },
+          {
+            "@type": "OrganizationRole",
+            "roleName": "Board member, representing WestCap",
+            "memberOf": { "@type": "Organization", "name": "Hunt Club" }
+          },
+          {
+            "@type": "OrganizationRole",
+            "roleName": "Board member",
+            "memberOf": { "@type": "Organization", "name": "SparkNC" }
+          },
+          {
+            "@type": "OrganizationRole",
+            "roleName": "Advisory board member",
+            "memberOf": { "@type": "Organization", "name": "Bull City Venture Partners" }
+          },
+          {
+            "@type": "OrganizationRole",
+            "roleName": "Former board member",
+            "memberOf": { "@type": "Organization", "name": "Santa Barbara Symphony" }
+          }
         ],
         "award": [
           "Forbes 30 Under 30, Marketing & Advertising (2018)",
@@ -129,7 +190,7 @@
           "Second place and NASA Life Sciences Award, Rice Business Plan Competition (2009), with NextRay",
           "Jury President (2019 to 2021) and Curator, AICP NEXT Awards"
         ],
-        "description": "Allen Mask (Allen Greene Mask III) is a Partner at WestCap, the multibillion-dollar growth equity firm founded by Laurence Tosi. He sits on the firm’s Investment and Valuation Committees, leads Strategic Operations (StratOps), its operating team, and is Managing Partner of CōLab, its creative agency and business accelerator. He co-founded his first venture, the student record label Vinyl Records, at the University of North Carolina, then built his career as an operator and executive at Google, Airbnb and Sonos. He invests personally and on behalf of institutions including BlackRock, MetLife and Aflac, and keeps a parallel career as a musician and producer with nearly 100 songs on Spotify. Based in Raleigh, North Carolina, he spends most of his time across WestCap’s offices in New York, San Francisco and London.",
+        "description": "Allen Mask (Allen Greene Mask III) is a Partner at WestCap, the multibillion-dollar growth equity firm founded by Laurence Tosi. He sits on the firm’s Investment and Valuation Committees, leads Strategic Operations (StratOps), its operating team, and is Managing Partner of CōLab, its creative agency and business accelerator. He co-founded his first venture, the student record label Vinyl Records, at the University of North Carolina, then built his career in product, marketing and general management at Google, Airbnb and Sonos. He invests personally and on behalf of institutions including BlackRock, MetLife and Aflac. He also keeps a shadow career as a multimedia creative, with more than 100 songs released on Spotify, a self-published book and a screenplay he is shopping for production. Based in Raleigh, North Carolina, he spends most of his time on site with clients and portfolio companies, and with his teams across WestCap’s offices in New York, San Francisco and London.",
         "sameAs": [
           "https://www.westcap.com/about/allen-mask",
           "https://www.linkedin.com/in/allenmask/",
@@ -139,6 +200,167 @@
           "https://music.apple.com/us/artist/allen-mask/1489196984",
           "https://www.youtube.com/allenmask",
           "https://raiseyour.bar"
+        ],
+        "knowsAbout": [
+          "growth equity",
+          "operating equity",
+          "strategic operations",
+          "brand strength and firm valuation",
+          "brand strategy",
+          "product development",
+          "product marketing",
+          "go-to-market strategy",
+          "audience development",
+          "business model innovation",
+          "organizational design",
+          "incentive design",
+          "creative leadership",
+          "executive advising",
+          "corporate governance",
+          "consumer technology",
+          "travel and hospitality",
+          "home hospitality and cocktail culture",
+          "AI transformation"
+        ],
+        "subjectOf": [
+          {
+            "@type": "ProfilePage",
+            "url": "https://allenmask.com/cv",
+            "name": "Allen Mask | CV"
+          },
+          {
+            "@type": "PodcastEpisode",
+            "name": "Driving Portfolio Value Through Operating Equity",
+            "url": "https://podcasts.apple.com/us/podcast/ep-116-allen-mask-of-westcap-driving-portfolio-value/id1693271242?i=1000751692181",
+            "datePublished": "2026-02",
+            "partOfSeries": { "@type": "PodcastSeries", "name": "Private Equity Value Creation Podcast (How To SaaS)" }
+          },
+          {
+            "@type": "VideoObject",
+            "name": "Conversation with Eric Boggs",
+            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7387519170575454208/",
+            "datePublished": "2025-10",
+            "publisher": { "@type": "Person", "name": "Eric Boggs" }
+          },
+          {
+            "@type": "Article",
+            "name": "Don’t Pick a Lane, Build the Road",
+            "url": "https://www.colabgroup.com/project/dont-pick-a-lane-build-the-road",
+            "datePublished": "2025-05",
+            "publisher": { "@type": "Organization", "name": "CōLab" }
+          },
+          {
+            "@type": "VideoObject",
+            "name": "Leaders, there’s a new meaning to OOO",
+            "url": "https://www.youtube.com/watch?v=04rcumsx6M8",
+            "datePublished": "2025-05",
+            "publisher": { "@type": "Organization", "name": "Fruition" }
+          },
+          {
+            "@type": "PodcastEpisode",
+            "name": "Part 4: Airbnb, Well Intentioned, Poorly Implemented",
+            "url": "https://podcasts.apple.com/us/podcast/part-4-airbnb-well-intentioned-poorly-implemented/id1678195277?i=1000702354304",
+            "datePublished": "2025-04",
+            "partOfSeries": { "@type": "PodcastSeries", "name": "Let’s Go with Julio" }
+          },
+          {
+            "@type": "Event",
+            "name": "Venture capital panel",
+            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7311467830749679616/",
+            "startDate": "2025-03",
+            "organizer": { "@type": "Organization", "name": "UNC Institute for Private Capital, Alternative Investments Conference" }
+          },
+          {
+            "@type": "Article",
+            "name": "Cosmetic or Catalytic? Allen Mask Dissects the Anatomy of a Transformative Rebrand",
+            "url": "https://www.huntclub.com/blog/cosmetic-or-catalytic-allen-mask-dissects-the-anatomy-of-a-transformative-rebrand-the-talent-it-takes",
+            "datePublished": "2024-12",
+            "publisher": { "@type": "Organization", "name": "Hunt Club" }
+          },
+          {
+            "@type": "Article",
+            "name": "How Creativity Drives Growth (SF Tech Week panel)",
+            "url": "https://www.colabgroup.com/project/how-creativity-drives-growth",
+            "datePublished": "2024-11",
+            "publisher": { "@type": "Organization", "name": "CōLab" }
+          },
+          {
+            "@type": "Article",
+            "name": "Leveraging Creativity as a Force for Growth",
+            "url": "https://www.westcap.com/stories/leveraging-creativity-as-a-force-for-growth",
+            "datePublished": "2024-07",
+            "publisher": { "@type": "Organization", "name": "WestCap" }
+          },
+          {
+            "@type": "PodcastEpisode",
+            "name": "On Openness with Leader and Creative, Allen Mask",
+            "url": "https://podcasts.apple.com/us/podcast/on-openness-with-leader-and-creative-allen-mask/id1565570377?i=1000519477133",
+            "datePublished": "2021-04",
+            "partOfSeries": { "@type": "PodcastSeries", "name": "On Pursuing" }
+          },
+          {
+            "@type": "NewsArticle",
+            "name": "Allen Mask joins the Board of Directors",
+            "url": "https://www.thesymphony.org/news/view/the-santa-barbara-symphony-welcomes-allen-mask-to-the-board-of-directors",
+            "datePublished": "2019",
+            "publisher": { "@type": "Organization", "name": "Santa Barbara Symphony" }
+          },
+          {
+            "@type": "Article",
+            "name": "How marketing has changed",
+            "url": "https://niice.co/blog/insights/how-marketing-has-changed",
+            "datePublished": "2019",
+            "publisher": { "@type": "Organization", "name": "Niice" }
+          },
+          {
+            "@type": "PodcastEpisode",
+            "name": "From Rapper to Banker to Marketing Hacker",
+            "url": "https://podcasts.apple.com/us/podcast/from-rapper-to-banker-to-marketing-hacker-with-allen-mask/id1366304285?i=1000416750888",
+            "datePublished": "2018-07",
+            "partOfSeries": { "@type": "PodcastSeries", "name": "Madmork Stories" }
+          },
+          {
+            "@type": "NewsArticle",
+            "name": "UNC honors leaders in journalism and communication",
+            "url": "https://www.wral.com/amp/14067304/",
+            "datePublished": "2014",
+            "publisher": { "@type": "Organization", "name": "WRAL" }
+          },
+          {
+            "@type": "Event",
+            "name": "Rebel Music, spoken word",
+            "url": "https://medium.com/@allenmask/tedxunc-a435960aa83c",
+            "startDate": "2013",
+            "organizer": { "@type": "Organization", "name": "TEDxUNC" }
+          },
+          {
+            "@type": "NewsArticle",
+            "name": "Startup showdown: NextRay takes second place at Rice",
+            "url": "https://money.cnn.com/galleries/2009/smallbusiness/0904/gallery.Rice_business_plan_competition_winners.smb/2.html",
+            "datePublished": "2009-04",
+            "publisher": { "@type": "Organization", "name": "CNN Money" }
+          },
+          {
+            "@type": "NewsArticle",
+            "name": "Student record label up for award",
+            "url": "https://newspapers.digitalnc.org/lccn/sn92068245/2008-11-18/ed-1/seq-8.pdf",
+            "datePublished": "2008-11",
+            "publisher": { "@type": "Organization", "name": "The Daily Tar Heel" }
+          },
+          {
+            "@type": "NewsArticle",
+            "name": "Vinyl Records hopes to spin off student talent",
+            "url": "https://www.dailytarheel.com/article/2008/09/vinyl-records-hopes-to-spin-off-student-talentbr",
+            "datePublished": "2008-09",
+            "publisher": { "@type": "Organization", "name": "The Daily Tar Heel" }
+          },
+          {
+            "@type": "NewsArticle",
+            "name": "UNC’s Vinyl Records label",
+            "url": "https://indyweek.com/music/unc-s-vinyl-records-label-spawned-extracurricular-activity/",
+            "datePublished": "2008",
+            "publisher": { "@type": "Organization", "name": "INDY Week" }
+          }
         ]
       },
       {
@@ -146,10 +368,25 @@
         "@id": "https://allenmask.com/#pour-house",
         "name": "Pour House",
         "isbn": "9798993091709",
-        "description": "A guide to building a cocktail program for your bar at home.",
+        "bookFormat": "https://schema.org/Paperback",
+        "inLanguage": "en",
+        "description": "A self-published guide to building a cocktail program for your bar at home.",
         "url": "https://www.barnesandnoble.com/w/pour-house-allen-greene-mask/1148912154?ean=9798993091709",
         "image": "https://allenmask.com/assets/pour-house-cover.png",
-        "author": { "@id": "https://allenmask.com/#person" }
+        "author": {
+          "@type": "Person",
+          "@id": "https://allenmask.com/#person",
+          "name": "Allen Greene Mask"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.barnesandnoble.com/w/pour-house-allen-greene-mask/1148912154?ean=9798993091709",
+          "availability": "https://schema.org/InStock",
+          "seller": {
+            "@type": "Organization",
+            "name": "Barnes & Noble"
+          }
+        }
       }
     ]
   }
@@ -552,7 +789,7 @@
       <section class="cv-section" aria-labelledby="sec-glance">
         <h2 id="sec-glance">At a glance</h2>
         <div class="card bio-prose">
-          <p>Allen Mask (Allen Greene Mask III) is a Partner at WestCap, the multibillion-dollar growth equity firm founded by Laurence Tosi. He sits on the firm’s Investment and Valuation Committees, leads Strategic Operations (StratOps), its operating team, and is Managing Partner of CōLab, its creative agency and business accelerator. He co-founded his first venture, the student record label Vinyl Records, at the University of North Carolina, then built his career as an operator and executive at Google, Airbnb and Sonos. He invests personally and on behalf of institutions including BlackRock, MetLife and Aflac, and keeps a parallel career as a musician and producer with nearly 100 songs on Spotify. Based in Raleigh, North Carolina, he spends most of his time across WestCap’s offices in New York, San Francisco and London.</p>
+          <p>Allen Mask (Allen Greene Mask III) is a Partner at WestCap, the multibillion-dollar growth equity firm founded by Laurence Tosi. He sits on the firm’s Investment and Valuation Committees, leads Strategic Operations (StratOps), its operating team, and is Managing Partner of CōLab, its creative agency and business accelerator. He co-founded his first venture, the student record label Vinyl Records, at the University of North Carolina, then built his career in product, marketing and general management at Google, Airbnb and Sonos. He invests personally and on behalf of institutions including BlackRock, MetLife and Aflac. He also keeps a shadow career as a multimedia creative, with more than 100 songs released on Spotify, a self-published book and a screenplay he is shopping for production. Based in Raleigh, North Carolina, he spends most of his time on site with clients and portfolio companies, and with his teams across WestCap’s offices in New York, San Francisco and London.</p>
         </div>
       </section>
 
@@ -564,7 +801,9 @@
 
           <p>He is the son of two physicians, who met in Boston while his mother was training at Boston University. His father, Dr. Allen Mask Jr., trained in internal medicine at Massachusetts General Hospital and Harvard Medical School, founded Raleigh Urgent Care Center in 1985, and has been WRAL-TV’s medical reporter since 1993. His mother, Dr. Deirdre Vance Batch, is an obstetrician-gynecologist with a master’s in public health from the Harvard T.H. Chan School of Public Health.</p>
 
-          <p>In a family of doctors, lawyers and public servants, Allen became the businessman and the artist. His sister, Sydney Batch, is a partner at the law firm Batch, Poore &amp; Williams and has led the Democrats in the North Carolina Senate since 2025.</p>
+          <p>In a family of doctors, lawyers and public servants, Allen became the businessman and the artist. His sister Sydney Batch is a partner at the law firm Batch, Poore &amp; Williams and has led the Democrats in the North Carolina Senate since 2025. His sister Deirdre Mask is the author of The Address Book. A Harvard Law School graduate and former Harvard Law Review editor, she studied at Oxford, earned a master’s in writing in Galway as a Mitchell Scholar, and has taught at Harvard.</p>
+
+          <p>His sister Dr. Bryan Batch is a professor of medicine at Duke, an endocrinologist who cares for veterans at the Durham VA, and faculty director of the Duke-NCCU Bridge Office; her research on diabetes, obesity and health disparities spans more than 70 peer-reviewed papers. His brother Kenny Batch is an industrial designer at SAS Institute in Cary and a master framer who framed and presented much of the art at The Umstead in Raleigh, for clients including the artists Derrick Adams, Justin Bua, Sungi Mlengeya and Beverly McIver. His sister Alex Mask is a dentist in Chapel Hill, with a DDS from UNC and a master’s in kinesiology from NC State.</p>
         </div>
       </section>
 
@@ -574,7 +813,7 @@
         <div class="card bio-prose">
           <p>Allen arrived at Carolina on a scholarship from the North Carolina Association of Broadcasters. As a sophomore, after a summer at Berklee College of Music, he co-founded Vinyl Records with Tripp Gobble and Grace Kennerly. It was a nonprofit, student-run record label that helped campus musicians record, release and promote their work. Students voted on the first signings.</p>
 
-          <p>The university backed it. Vinyl won a $25,000 innovation grant from the Kenan Institute of Private Enterprise and was a national finalist in the Race to BE Creative competition, hosted by Russell Simmons. UNC later folded the label into its curriculum for a time so students could earn industry experience for credit.</p>
+          <p>The university backed it. Vinyl won a $25,000 innovation grant from the Kenan Institute of Private Enterprise and was a national finalist in the Race to BE Creative competition, hosted by Russell Simmons. UNC later folded the label into its curriculum for a time.</p>
 
           <p>Alongside Vinyl, he studied management and entrepreneurship at the London School of Economics. He graduated from UNC’s School of Journalism and Mass Communication, now the Hussman School, with a B.A., a minor in Entrepreneurship that grew out of Vinyl, and a minor in Jazz Studies. The jazz training became the foundation of his work as a composer and music producer.</p>
         </div>
@@ -584,13 +823,13 @@
       <section class="cv-section" aria-labelledby="sec-wall-street">
         <h2 id="sec-wall-street">From Wall Street to Silicon Valley</h2>
         <div class="card bio-prose">
-          <p>Carolina also introduced him to investing. He was a two-time champion of the Undergraduate Venture Capital Investment Competition at UNC Kenan-Flagler and an associate on the Kenan-Flagler Private Equity Fund under Professor Clay Hamner. He was also the financial analyst for NextRay, a UNC medical imaging startup co-founded by Dr. Etta Pisano, which took second place and the NASA Life Sciences Award at the 2009 Rice Business Plan Competition.</p>
+          <p>Carolina also introduced him to investing. He was a two-time champion of the Undergraduate Venture Capital Investment Competition at UNC Kenan-Flagler. One of his judges there was David Jones, co-founder of Bull City Venture Partners, whose advisory board Allen joined years later. He was an associate on the Kenan-Flagler Private Equity Fund under Professor Clay Hamner, and the financial analyst for NextRay, a UNC medical imaging startup co-founded by Dr. Etta Pisano, which took second place and the NASA Life Sciences Award at the 2009 Rice Business Plan Competition.</p>
 
           <p>That path led to Goldman Sachs, where he spent the summer of 2009 in the Consumer and Retail investment banking group, working on the $360 million IPO of Education Management Corporation. He earned a full-time offer and the firm’s Scholarship for Excellence. As an analyst he was sector captain for fashion retail and food and beverage clients, supporting deals for Saks Fifth Avenue and Polo Ralph Lauren. He left the analyst program and moved west to join Carly Mask, then a technology executive in Silicon Valley. Carly is now his wife and Chief Creative at Camp Digital.</p>
 
-          <p>At Google, over four years, he cut his teeth in big tech. He learned sales on AdWords, managing more than $50 million in annual revenue, then built video and display solutions for agencies at YouTube. As a charter member of Android’s global brand and creative team, he learned the creative side of the business. As a product marketing manager on Google Play, he learned business development and entertainment, partnering with record labels, film studios and game developers. Google recognized him with internal awards for SMB sales in 2012 and global marketing in 2013.</p>
+          <p>At Google, over four years, he cut his teeth in big tech. He learned sales at AdWords, managing more than $50 million in annual revenue, then moved into product at YouTube, building video and display product solutions for agencies. As a charter member of Android’s global brand and creative team, he learned the creative side of the business. As a product marketing manager on Google Play, he learned business development and entertainment, partnering with record labels, film studios and game developers. Google recognized him with internal awards for SMB sales in 2012 and global marketing in 2013.</p>
 
-          <p>He next reunited with Carolina friend Ryan Allis at the social startup Connect, first advising its COO and then joining the founding team as Director of Marketing and Growth. Allen led marketing and growth product as the company moved from mapping friends’ locations to helping them meet in person. About a year and a half in, Facebook cut off access to its APIs overnight, and the management team had to wind the business down. Allen says it taught him how to lead a strong business when outside forces change its fate in a day.</p>
+          <p>He next joined Ryan Allis, a Carolina friend who had co-founded the email marketing company iContact and sold it for $169 million, at the social startup Connect. Allen first advised its COO, then joined the founding team as Director of Marketing and Growth, leading marketing and growth product as the company moved from mapping friends’ locations to helping them meet in person. About a year and a half in, Facebook changed its API access in the middle of Connect’s Series B raise. The company couldn’t pivot fast enough and had to slim down. Allen says it taught him how to lead a strong business when outside forces change its fate overnight.</p>
         </div>
       </section>
 
@@ -600,7 +839,7 @@
         <div class="card bio-prose">
           <p>At Airbnb, Allen was the company’s first product marketing hire and built its global product marketing team. He also served as General Manager of Magical Trips, the startup inside Airbnb that moved the company beyond accommodation into end-to-end travel, holding both roles at once. As one of three general managers, he reported directly to CEO Brian Chesky, alongside then-CFO Laurence Tosi. As head of global product marketing, he reported to CMO Jonathan Mildenhall and sat on the marketing leadership team. His team took Airbnb Experiences from beta to commercial launch, and in 2017 he introduced the founders on stage at The Orpheum in Los Angeles for the global debut.</p>
 
-          <p>At Sonos, Allen returned to the consumer electronics and connected-home work he began on Android. Over three and a half years he held global leadership, at different times, for product marketing, consumer intelligence, creative platforms and strategic partnerships. In partnerships he negotiated AirPlay 2 into Sonos’s newest hardware line. He also negotiated the first deal to put Amazon Alexa and Google Assistant side by side on a device made by neither company.</p>
+          <p>At Sonos, Allen returned to the consumer electronics and connected-home work he began on Android. He joined as VP, Marketing, Intelligence and Partnerships, and over three and a half years held global leadership, at different times, for product marketing, consumer intelligence, strategic partnerships and creative platforms, the hardware team behind Sonos’s special edition products. In partnerships he negotiated AirPlay 2 into Sonos’s newest hardware line. He also negotiated the first deal to put Amazon Alexa and Google Assistant side by side on a device made by neither company.</p>
 
           <p>Working closely with the finance organization, he helped lead Sonos through its 2018 IPO, contributing to the S-1, forecasting and business planning, and internal communications and employee engagement. Having worked at public companies before, he now saw the move from private to public as part of the management team. To mark the listing, his team worked with Nasdaq, Grammy-winning producer Giles Martin and Oscar-winning sound designer Chris Jenkins to redesign the sound of Nasdaq’s opening bell, the first change in its 18-year history. Allen and the team then rang it on Sonos’s first day of trading. He later became Chief of Staff to the CEO, serving on the executive leadership team in support of the CEO and the board, and stepped in for a time as interim Chief of Staff to the Chief Product Officer.</p>
         </div>
@@ -610,11 +849,11 @@
       <section class="cv-section" aria-labelledby="sec-investor">
         <h2 id="sec-investor">Investor</h2>
         <div class="card bio-prose">
-          <p>In 2020 Allen reunited with Laurence Tosi at WestCap, where he pairs his financial training with his operating work in product, go-to-market and operations. He is a Partner, sits on the Investment Committee and the Valuation Committee, and leads Strategic Operations (StratOps), the firm’s operating team. He is also Managing Partner of CōLab, a creative agency and business accelerator backed by WestCap that serves its portfolio and select outside clients. He sources and leads deals, and because WestCap runs every decision through a central Investment Committee, he is involved in each investment the firm makes, rather than scouting deals for other partners. Through StratOps and CōLab, he works hands-on with portfolio companies to drive growth.</p>
+          <p>In 2020 Allen reunited with Laurence Tosi at WestCap, where he pairs his financial training with his operating work in product, go-to-market and operations. He is a Partner, sits on the Investment Committee and the Valuation Committee, and leads Strategic Operations (StratOps), the firm’s operating team. He is also Managing Partner of CōLab, a creative agency and business accelerator backed by WestCap that serves its portfolio and select outside clients.</p>
 
-          <p>He works across the WestCap portfolio, which includes StubHub and Klarna, both now public, and Dragos, acquired by Accenture. He represents WestCap on the boards of Preply, Found and Hunt Club. He oversaw his team’s contribution to a 2026 study by Bella Private Markets, WestCap and Tracksuit that linked a 10-point gain in brand awareness to a 17% gain in enterprise value.</p>
+          <p>He sources and leads deals, and because WestCap runs every decision through a central Investment Committee, he is involved in each investment the firm makes, rather than scouting deals for other partners. Through StratOps and CōLab, he works hands-on with portfolio companies to drive growth. He works across the WestCap portfolio, which includes StubHub and Klarna, both now public, and Dragos, acquired by Accenture. He represents WestCap on the boards of Preply, Found and Hunt Club. He oversaw his team’s contribution to a 2026 study by Bella Private Markets, WestCap and Tracksuit that linked a 10-point gain in brand awareness to a 17% gain in enterprise value.</p>
 
-          <p>Outside the firm, he has backed Acre Homes, Submix, WeShare, Landing Locals and the restaurant Quin as an angel investor. He also invests in real estate in North Carolina, advises Bull City Venture Partners, and sits on the board of SparkNC. From 2021 to 2022 he advised The New York Times as a consultant and executive coach to the office of the CMO, focusing on organizational transformation and on new product development and go-to-market for New York Times All Access.</p>
+          <p>Outside the firm, he has backed Acre Homes, Submix, WeShare, Landing Locals and the restaurant Quin as an angel investor. He also invests in real estate in North Carolina, sits on the advisory board of Bull City Venture Partners, and sits on the board of SparkNC. From 2021 to 2022 he advised The New York Times as a consultant and executive coach to the office of the CMO, focusing on organizational transformation and on new product development and go-to-market for New York Times All Access.</p>
         </div>
       </section>
 
@@ -624,13 +863,13 @@
         <div class="card bio-prose">
           <p>His creative life started early. Before music, Allen was known for slam poetry, competing nationally for North Carolina at Brave New Voices in 2005 and 2006. As a teenager he worked as a production assistant for Live Nation at its Raleigh amphitheater, on tours by Willie Nelson, Brooks &amp; Dunn and Rascal Flatts. In high school and college he wrote and performed with three bands, MetaForce, ContraDiction and The McCauliffe Brothers, before going solo and releasing a steady body of work from 2009 on.</p>
 
-          <p>Allen calls himself a producer before a performer. He has written, produced and published nearly 100 songs on Spotify, across albums including Pilot Season (2010), Sweet Dreams (2011), Feast (2020) and Pandemos (2022). He has worked with artists including Kane Smego and G Yamazawa, and opened for Plain White T’s, Sean Kingston and Anoop Desai. Booked to open for J. Cole at Cat’s Cradle, he headlined the show when Cole couldn’t make it. In 2011 his band won the DoSomething.org and VH1 Save The Music Battle of the Bands, raising money for instruments for a San Francisco after-school arts program.</p>
+          <p>Allen calls himself a producer before a performer. He has written, produced and released more than 100 songs on Spotify, across albums including Pilot Season (2010), Sweet Dreams (2011), Feast (2020) and Pandemos (2022). He has worked with artists including Kane Smego and G Yamazawa, and opened for Plain White T’s, Sean Kingston and Anoop Desai. Booked to open for J. Cole at Cat’s Cradle, he headlined the show when Cole couldn’t make it. In 2011 his band won the DoSomething.org and VH1 Save The Music Battle of the Bands, raising money for instruments for a San Francisco after-school arts program.</p>
 
           <p>He has also worked as an agency strategist. Freelancing for Bokeh, the San Francisco agency led by David Bates, he developed Spotify’s global product marketing education playbook, helped launch podcasts on Spotify and worked on Spotify for Artists’ Grammys campaign. He also worked on Bumble and launched a holiday campaign and a suite of B2B products for Affirm.</p>
 
           <p>From 2018 to 2019 he advised American Express on music and entertainment as a member of its Sound Board, a group of artists, influencers and executives that included musician Kenna, director and photographer Petra Collins, Fenty creative director Ciara Pardo and former Depop CMO Peter Semple. He has also served as jury president and curator for the AICP NEXT Awards, judging alongside advertising leaders including Jimmy Smith, Jeff Kling and Susan Credle.</p>
 
-          <p>With David Bates he co-wrote In Vitro, a feature screenplay now being shopped for production with producer Josh Bachove. His first book, Pour House, is a guide to building a cocktail program for your bar at home, and he founded RaiseYour.Bar as its companion hospitality site. He performed spoken word at TEDxUNC in 2013.</p>
+          <p>With David Bates he co-wrote In Vitro, a feature screenplay he is now shopping for production with producer Josh Bachove. His first book, Pour House, is a self-published guide to building a cocktail program for your bar at home, and he founded RaiseYour.Bar as its companion hospitality site. He performed spoken word at TEDxUNC in 2013.</p>
         </div>
       </section>
 
