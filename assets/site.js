@@ -102,6 +102,93 @@
     });
   }
 
+  // Press-kit Copy Buttons (/cv)
+  var copyButtons = document.querySelectorAll('[data-copy-target]');
+  if (copyButtons.length > 0) {
+    var copyStatus = document.getElementById('copyStatus');
+    var copyTimers = new WeakMap();
+
+    function copyTextWithFallback(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text).catch(function () {
+          return fallbackCopy(text);
+        });
+      }
+      return fallbackCopy(text);
+    }
+
+    function fallbackCopy(text) {
+      return new Promise(function (resolve, reject) {
+        var textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.top = '-9999px';
+        textarea.style.left = '-9999px';
+        document.body.appendChild(textarea);
+        textarea.focus();
+        textarea.select();
+        try {
+          var ok = document.execCommand('copy');
+          document.body.removeChild(textarea);
+          if (ok) {
+            resolve();
+          } else {
+            reject(new Error('Copy command failed'));
+          }
+        } catch (err) {
+          document.body.removeChild(textarea);
+          reject(err);
+        }
+      });
+    }
+
+    function getCopyText(target) {
+      if (target === 'bio') {
+        var paragraphs = document.querySelectorAll('[data-bio-paragraph]');
+        return Array.prototype.map.call(paragraphs, function (p) {
+          return p.textContent.trim();
+        }).filter(Boolean).join('\n\n');
+      }
+      if (target === 'short-bio') {
+        var shortEl = document.getElementById('short-bio-text');
+        return shortEl ? shortEl.textContent.trim() : '';
+      }
+      return '';
+    }
+
+    copyButtons.forEach(function (btn) {
+      var originalLabel = btn.textContent.trim();
+      btn.addEventListener('click', function () {
+        var target = btn.getAttribute('data-copy-target');
+        var text = getCopyText(target);
+        if (!text) return;
+
+        copyTextWithFallback(text).then(function () {
+          if (copyTimers.has(btn)) {
+            clearTimeout(copyTimers.get(btn));
+          }
+          btn.textContent = 'Copied';
+          btn.setAttribute('data-copied', 'true');
+          if (copyStatus) {
+            copyStatus.textContent = '';
+            setTimeout(function () {
+              copyStatus.textContent = target === 'short-bio'
+                ? 'Short bio copied to clipboard.'
+                : 'Bio copied to clipboard.';
+            }, 10);
+          }
+          var timer = setTimeout(function () {
+            btn.textContent = originalLabel;
+            btn.removeAttribute('data-copied');
+            copyTimers.delete(btn);
+          }, 2000);
+          copyTimers.set(btn, timer);
+        }).catch(function () {});
+      });
+    });
+  }
+
   // Live Market Hours & Ticker Status Integration
   var tickerPills = document.querySelectorAll('[data-ticker]');
   if (tickerPills.length > 0) {
