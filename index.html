@@ -57,7 +57,7 @@
         "url": "https://allenmask.com/",
         "name": "Allen Mask | Entrepreneur, Operator & Investor | WestCap",
         "dateCreated": "2026-09-05T00:00:00Z",
-        "dateModified": "2027-01-01T16:50:00-05:00",
+        "dateModified": "2027-01-02T10:47:00-05:00",
         "inLanguage": "en-US",
         "isPartOf": { "@id": "https://allenmask.com/#website" },
         "mainEntity": { "@id": "https://allenmask.com/#person" }
@@ -1059,6 +1059,20 @@
       color: var(--text);
     }
 
+    .footer-icon {
+      display: inline-flex;
+      align-items: center;
+      color: var(--text-dim);
+      opacity: 0.65;
+      text-decoration: none;
+      transition: opacity 0.2s ease, color 0.2s ease;
+    }
+
+    .footer-icon:hover {
+      opacity: 1;
+      color: var(--text);
+    }
+
     /* Spotlight / Contrast Card (Latest Project) */
     .spotlight-card {
       background: var(--spotlight-bg) !important;
@@ -1335,6 +1349,10 @@
       </a>
       <span class="footer-sep" aria-hidden="true">&middot;</span>
       <a href="/cv" class="footer-cv" aria-label="Allen Mask full CV and biography">CV</a>
+      <span class="footer-sep" aria-hidden="true">&middot;</span>
+      <a href="https://www.instagram.com/allenmask/" target="_blank" rel="me noopener" class="footer-icon" aria-label="Instagram">
+        <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+      </a>
     </footer>
 
   </div>
